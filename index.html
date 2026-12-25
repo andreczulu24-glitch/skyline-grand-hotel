@@ -5,8 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#07182b">
-<title>Skyline Grand Hotel | Lusaka, Zambia</title>
-<meta name="description" content="Experience exceptional hospitality at Skyline Grand Hotel, Avondale, Lusaka. Accommodation, dining, bar, pool, gym and conference facilities.">
+
+<title>Skyline Grand Hotel | Avondale, Lusaka</title>
+<meta name="description" content="Discover exceptional hospitality at Skyline Grand Hotel in Avondale, Lusaka. Accommodation, restaurant, bar, swimming pool, gym and conference facilities.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,14 +15,14 @@
 
 <style>
 :root {
-  --navy:#07182b;
-  --navy2:#102b45;
-  --silver:#aebdcd;
-  --gold:#b9a27a;
-  --cream:#f7f6f2;
-  --white:#fff;
-  --muted:#788493;
-  --ink:#1d2d3d;
+ --navy:#07182b;
+ --navy2:#102b45;
+ --silver:#aebdcd;
+ --gold:#b9a27a;
+ --cream:#f7f6f2;
+ --white:#fff;
+ --muted:#788493;
+ --ink:#1d2d3d;
 }
 
 * {margin:0;padding:0;box-sizing:border-box}
@@ -59,8 +60,8 @@ header {
  object-fit:contain;
 }
 
-nav {display:flex;align-items:center;gap:27px}
-nav a {font-size:9px;font-weight:600;letter-spacing:1.2px;color:var(--navy)}
+nav {display:flex;align-items:center;gap:25px}
+nav a {font-size:9px;font-weight:600;letter-spacing:1px;color:var(--navy)}
 nav a:hover {color:var(--gold)}
 .nav-book {background:var(--navy);color:white;padding:15px 20px}
 .menu {display:none;background:none;border:0;font-size:28px;color:var(--navy)}
@@ -73,7 +74,6 @@ nav a:hover {color:var(--gold)}
  align-items:center;
  padding:80px 10%;
  color:white;
- position:relative;
  background:
  linear-gradient(90deg,#06172bed 0%,#06172bbd 50%,#06172b42 100%),
  url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=2000') center/cover;
@@ -103,14 +103,32 @@ nav a:hover {color:var(--gold)}
 .btn-outline {border:1px solid #ffffff9c;color:white;margin-left:9px}
 .btn:hover {transform:translateY(-3px);background:var(--gold);color:white;border-color:var(--gold)}
 
-.intro {padding:105px 9%;text-align:center}
+.intro {padding:100px 9%;text-align:center}
 .label {font-size:9px;letter-spacing:4px;color:#9b896a;font-weight:700;margin-bottom:19px}
 .heading {font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,57px);font-weight:400;color:var(--navy);line-height:1.2}
-.intro p {max-width:690px;margin:23px auto 0;font-size:13px;line-height:2;color:var(--muted)}
+
+.intro p {
+ max-width:720px;
+ margin:23px auto 0;
+ font-size:13px;
+ line-height:2;
+ color:var(--muted);
+}
 
 .section {padding:95px 9%}
 .section-heading {margin-bottom:45px}
 .section-heading p {font-size:13px;line-height:1.9;color:var(--muted);max-width:600px;margin-top:17px}
+
+.about {background:white}
+.about-grid {
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:70px;
+ align-items:center;
+}
+.about-image {width:100%;height:450px;object-fit:cover}
+.about-copy p {font-size:13px;line-height:2;color:var(--muted);margin-top:19px}
+.about-copy .btn {margin-top:25px;background:var(--navy);color:white}
 
 .rooms {background:var(--cream)}
 .room-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
@@ -135,7 +153,6 @@ nav a:hover {color:var(--gold)}
  font-weight:700;
 }
 .room-link:hover {background:var(--gold)}
-
 .note {font-size:10px;color:var(--muted);margin-top:25px;letter-spacing:.4px}
 
 .split {
@@ -155,11 +172,7 @@ nav a:hover {color:var(--gold)}
 
 .facilities {background:var(--cream)}
 .facility-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.facility {
- background:white;
- padding:34px 27px;
- border:1px solid #ebe8e1;
-}
+.facility {background:white;padding:34px 27px;border:1px solid #ebe8e1}
 .facility-number {font-family:'Playfair Display',serif;font-size:27px;color:var(--gold);margin-bottom:17px}
 .facility h3 {font-family:'Playfair Display',serif;font-size:23px;font-weight:400;color:var(--navy);margin-bottom:10px}
 .facility p {font-size:11px;color:var(--muted);line-height:1.9}
@@ -176,7 +189,7 @@ nav a:hover {color:var(--gold)}
 }
 .contact .heading {color:white}
 .contact p {max-width:560px;margin:20px auto 30px;color:#c6d1dc;font-size:13px;line-height:2}
-.contact-details {display:flex;justify-content:center;gap:35px;flex-wrap:wrap;margin:30px 0;color:#dce4ec;font-size:12px}
+.contact-details {display:flex;justify-content:center;gap:30px;flex-wrap:wrap;margin:30px 0;color:#dce4ec;font-size:12px}
 .contact-actions {display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
 .contact-actions .btn-outline {margin:0}
 
@@ -208,7 +221,7 @@ footer a:hover {color:white}
  nav a {font-size:8px}
  .section {padding:75px 7%}
  .room-grid {grid-template-columns:repeat(2,1fr)}
- .split {gap:35px}
+ .split,.about-grid {gap:35px}
 }
 
 @media(max-width:700px) {
@@ -238,10 +251,10 @@ footer a:hover {color:white}
  .btn {padding:15px 17px;font-size:8px}
  .intro {padding:75px 7%}
  .section {padding:70px 7%}
+ .about-grid,.split {grid-template-columns:1fr;gap:32px}
+ .about-image,.split-image {height:290px}
  .room-grid {grid-template-columns:1fr}
  .room-photo {height:250px}
- .split {grid-template-columns:1fr;gap:32px}
- .split-image {height:290px}
  .facility-grid {grid-template-columns:1fr}
  .gallery-grid {grid-template-columns:1fr 1fr}
  .gallery-grid img,.gallery-grid img:first-child {height:175px;grid-row:auto}
@@ -266,10 +279,10 @@ footer a:hover {color:white}
  <button class="menu" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
  <nav id="navigation">
   <a href="#home" onclick="closeMenu()">HOME</a>
+  <a href="#about" onclick="closeMenu()">ABOUT</a>
   <a href="#rooms" onclick="closeMenu()">ROOMS & RATES</a>
   <a href="#dining" onclick="closeMenu()">DINING</a>
   <a href="#facilities" onclick="closeMenu()">FACILITIES</a>
-  <a href="#conferences" onclick="closeMenu()">CONFERENCES</a>
   <a href="#contact" class="nav-book" onclick="closeMenu()">CONTACT US</a>
  </nav>
 </header>
@@ -280,7 +293,7 @@ footer a:hover {color:white}
  <div class="hero-content">
   <div class="eyebrow">WELCOME TO SKYLINE GRAND HOTEL</div>
   <h1>Hospitality,<br><span>Elevated.</span></h1>
-  <p>Discover a complete hospitality experience in Avondale, Lusaka. From comfortable accommodation and exceptional dining to leisure and business facilities, welcome to Skyline Grand Hotel.</p>
+  <p>Discover a complete hospitality experience in Avondale, Lusaka. From comfortable accommodation and inviting dining to leisure and business facilities, welcome to Skyline Grand Hotel.</p>
   <a href="#rooms" class="btn btn-light">EXPLORE OUR ROOMS</a>
   <a href="#contact" class="btn btn-outline">MAKE AN ENQUIRY</a>
  </div>
@@ -289,14 +302,33 @@ footer a:hover {color:white}
 <section class="intro">
  <div class="label">THE SKYLINE EXPERIENCE</div>
  <h2 class="heading">More Than A Stay.<br>A Complete Experience.</h2>
- <p>Whether you are visiting for business, leisure or a relaxing getaway, Skyline Grand Hotel brings accommodation, dining, recreation and professional facilities together under one roof.</p>
+ <p>Nestled in the heart of Avondale, Lusaka, Skyline Grand Hotel offers a refined blend of comfort, elegance and exceptional hospitality. Designed for both business and leisure travellers, our hotel provides a welcoming retreat where every detail contributes to a memorable experience.</p>
+</section>
+
+<section class="section about" id="about">
+ <div class="about-grid">
+  <img class="about-image" src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=1100" alt="Elegant hotel interior">
+
+  <div class="about-copy">
+   <div class="label">GET TO KNOW US</div>
+   <h2 class="heading">A Destination For Every Occasion.</h2>
+
+   <p>From thoughtfully selected accommodation and delightful dining to leisure and modern conference facilities, Skyline Grand Hotel brings everything together under one roof.</p>
+
+   <p>Whether you are visiting for a business engagement, a weekend escape or a special occasion, discover a destination where comfort meets sophistication.</p>
+
+   <p>Our commitment is to create a welcoming environment where guests can relax, connect and enjoy the experience of genuine hospitality.</p>
+
+   <a href="#facilities" class="btn">EXPLORE OUR FACILITIES</a>
+  </div>
+ </div>
 </section>
 
 <section class="section rooms" id="rooms">
  <div class="section-heading">
   <div class="label">ACCOMMODATION & ROOM RATES</div>
   <h2 class="heading">Find Your Perfect Stay.</h2>
-  <p>Choose from our range of accommodation options, designed to make every visit comfortable and memorable.</p>
+  <p>Discover accommodation options designed to make every visit comfortable and memorable.</p>
  </div>
 
  <div class="room-grid">
@@ -362,16 +394,18 @@ footer a:hover {color:white}
   </article>
 
  </div>
- <p class="note">All room rates are quoted in Zambian Kwacha (ZMW) per night. Please contact the hotel to confirm availability and booking details.</p>
+
+ <p class="note">All rates are quoted in Zambian Kwacha (ZMW) per night. Please contact the hotel to confirm availability and booking details.</p>
 </section>
 
 <section class="section" id="dining">
  <div class="split">
   <img class="split-image" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1100" alt="Restaurant dining">
+
   <div class="split-content">
    <div class="label">RESTAURANT & DINING</div>
-   <h2 class="heading">A Taste Of<br>Something Special.</h2>
-   <p>Enjoy delicious meals in a welcoming dining environment. Whether you are joining us for a meal or enjoying time with friends and family, discover dining at Skyline Grand Hotel.</p>
+   <h2 class="heading">A Taste Of Something Special.</h2>
+   <p>Discover a welcoming dining destination at Skyline Grand Hotel. From delicious meals to enjoyable moments around the table, our restaurant offers guests a place to connect, unwind and savour the experience.</p>
    <a href="#contact" class="btn btn-light" style="background:var(--navy);color:white">DINING ENQUIRIES</a>
   </div>
  </div>
@@ -382,10 +416,11 @@ footer a:hover {color:white}
   <div class="split-content">
    <div class="label">THE SKYLINE BAR</div>
    <h2 class="heading">Good Company.<br>Great Atmosphere.</h2>
-   <p>Unwind and enjoy refreshing drinks at the Skyline Grand Hotel bar. A place to relax, connect and make the most of your time with us.</p>
+   <p>Step into a welcoming atmosphere at the Skyline Grand Hotel bar. Whether catching up with friends or unwinding after a busy day, enjoy refreshing drinks and moments worth sharing.</p>
    <a href="#contact" class="btn btn-light">VISIT THE HOTEL</a>
   </div>
-  <img class="feature-image split-image" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1100" alt="Bar interior">
+
+  <img class="split-image" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1100" alt="Bar interior">
  </div>
 </section>
 
@@ -397,6 +432,7 @@ footer a:hover {color:white}
  </div>
 
  <div class="facility-grid">
+
   <article class="facility">
    <div class="facility-number">01</div>
    <h3>Swimming Pool</h3>
@@ -432,15 +468,17 @@ footer a:hover {color:white}
    <h3>Conference Facilities</h3>
    <p>Modern facilities for meetings, corporate gatherings and professional events.</p>
   </article>
+
  </div>
 </section>
 
 <section class="section dark" id="conferences">
  <div class="split">
   <img class="split-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1100" alt="Conference meeting space">
+
   <div class="split-content">
    <div class="label">BUSINESS & EVENTS</div>
-   <h2 class="heading">Where Business<br>Comes Together.</h2>
+   <h2 class="heading">Where Business Comes Together.</h2>
    <p>Bring people together at Skyline Grand Hotel. Our modern conference facilities provide a setting for business meetings, corporate gatherings and professional events.</p>
    <a href="#contact" class="btn btn-light">CONFERENCE ENQUIRIES</a>
   </div>
@@ -455,18 +493,20 @@ footer a:hover {color:white}
  </div>
 
  <div class="gallery-grid">
-  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000" alt="Hotel">
-  <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800" alt="Hotel room">
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000" alt="Hotel exterior">
+  <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800" alt="Hotel interior">
   <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="Dining">
-  <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000" alt="Pool">
+  <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000" alt="Swimming pool">
  </div>
+
  <p class="note">Photography shown is illustrative and will be replaced with official Skyline Grand Hotel photographs.</p>
 </section>
 
 <section class="section contact" id="contact">
  <div class="label">YOUR SKYLINE EXPERIENCE BEGINS HERE</div>
  <h2 class="heading">We Look Forward<br>To Welcoming You.</h2>
- <p>Contact our team for room availability, reservations, dining enquiries, conference bookings and more.</p>
+
+ <p>Whether you are planning a relaxing stay, a dining experience or a professional gathering, our team looks forward to assisting you. Get in touch to discuss your requirements and make an enquiry.</p>
 
  <div class="contact-details">
   <span>Imboswa Road, Avondale, Lusaka</span>
@@ -477,7 +517,7 @@ footer a:hover {color:white}
  <div class="contact-actions">
   <a href="tel:0574867690" class="btn btn-light">CALL THE HOTEL</a>
   <a href="mailto:skylinegrandhotelltd@gmail.com" class="btn btn-outline">SEND AN EMAIL</a>
-  <a href="https://www.google.com/maps/search/?api=1&query=Imboswa+Road+Avondale+Lusaka+Zambia" target="_blank" class="btn btn-outline">FIND US</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Imboswa+Road+Avondale+Lusaka+Zambia" target="_blank" rel="noopener" class="btn btn-outline">FIND US</a>
  </div>
 </section>
 
@@ -485,15 +525,17 @@ footer a:hover {color:white}
 
 <footer>
  <div class="footer-grid">
+
   <div>
-   <img src="IMG_2095.jpeg" class="footer-logo" alt="Skyline Grand Hotel">
+   <img src="IMG_2095.jpeg" class="footer-logo" alt="Skyline Grand Hotel logo">
    <p style="margin-top:17px;max-width:280px">More than a stay. A complete experience.</p>
   </div>
 
   <div>
    <h4>EXPLORE</h4>
+   <p><a href="#about">About Skyline</a></p>
    <p><a href="#rooms">Accommodation & Rates</a></p>
-   <p><a href="#dining">Restaurant</a></p>
+   <p><a href="#dining">Restaurant & Bar</a></p>
    <p><a href="#facilities">Facilities</a></p>
    <p><a href="#conferences">Conferences</a></p>
   </div>
@@ -504,6 +546,7 @@ footer a:hover {color:white}
    <p><a href="mailto:skylinegrandhotelltd@gmail.com">Email the Hotel</a></p>
    <p>Imboswa Road, Avondale, Lusaka</p>
   </div>
+
  </div>
 
  <div class="footer-bottom">
@@ -518,6 +561,7 @@ footer a:hover {color:white}
 function toggleMenu() {
  document.getElementById('navigation').classList.toggle('active');
 }
+
 function closeMenu() {
  document.getElementById('navigation').classList.remove('active');
 }
