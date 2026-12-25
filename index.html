@@ -4,10 +4,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#071a2d">
-
-<title>Skyline Grand Hotel | Experience Exceptional Hospitality</title>
-<meta name="description" content="Discover accommodation, dining, leisure and conference experiences at Skyline Grand Hotel.">
+<meta name="theme-color" content="#07182b">
+<title>Skyline Grand Hotel | Lusaka, Zambia</title>
+<meta name="description" content="Experience exceptional hospitality at Skyline Grand Hotel, Avondale, Lusaka. Accommodation, dining, bar, pool, gym and conference facilities.">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,527 +14,240 @@
 
 <style>
 :root {
-  --navy: #071a2d;
-  --navy2: #102b45;
-  --silver: #b8c5d3;
-  --white: #ffffff;
-  --light: #f4f6f8;
-  --text: #273747;
-  --muted: #778391;
+  --navy:#07182b;
+  --navy2:#102b45;
+  --silver:#aebdcd;
+  --gold:#b9a27a;
+  --cream:#f7f6f2;
+  --white:#fff;
+  --muted:#788493;
+  --ink:#1d2d3d;
 }
 
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: 'DM Sans', sans-serif;
-  color: var(--text);
-  background: white;
-  overflow-x: hidden;
-}
-
-a {
-  color: inherit;
-  text-decoration: none;
-}
-
-button { font-family: inherit; }
+* {margin:0;padding:0;box-sizing:border-box}
+html {scroll-behavior:smooth}
+body {font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;overflow-x:hidden}
+a {text-decoration:none;color:inherit}
+img {display:block;max-width:100%}
 
 .topbar {
-  background: var(--navy);
-  color: #d6e0e9;
-  padding: 10px 7%;
-  display: flex;
-  justify-content: space-between;
-  font-size: 10px;
-  letter-spacing: 1px;
+ background:var(--navy);
+ color:#c7d2df;
+ padding:11px 7%;
+ display:flex;
+ justify-content:space-between;
+ font-size:9px;
+ letter-spacing:2px;
 }
 
 header {
-  height: 92px;
-  padding: 0 7%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background: white;
-  position: sticky;
-  top: 0;
-  z-index: 100;
-  box-shadow: 0 3px 20px #071a2d0b;
+ height:96px;
+ padding:0 7%;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ background:white;
+ position:sticky;
+ top:0;
+ z-index:100;
+ box-shadow:0 4px 25px #07182b0b;
 }
 
-.brand {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  color: var(--navy);
+.brand img {
+ width:230px;
+ height:78px;
+ object-fit:contain;
 }
 
-.brand-symbol {
-  font-family: 'Playfair Display', serif;
-  font-size: 39px;
-  line-height: 1;
-  color: #7890a7;
-}
-
-.brand-name {
-  font-family: 'Playfair Display', serif;
-  font-size: 21px;
-  letter-spacing: 2px;
-}
-
-.brand-name span {
-  display: block;
-  text-align: center;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 9px;
-  letter-spacing: 5px;
-  margin-top: 4px;
-}
-
-nav {
-  display: flex;
-  align-items: center;
-  gap: 27px;
-}
-
-nav a {
-  font-size: 10px;
-  letter-spacing: 1px;
-  font-weight: 600;
-  color: #263b4f;
-  transition: .2s;
-}
-
-nav a:hover { color: #829bb2; }
-
-.nav-cta {
-  background: var(--navy);
-  color: white;
-  padding: 15px 20px;
-}
-
-.menu {
-  display: none;
-  border: 0;
-  background: none;
-  color: var(--navy);
-  font-size: 28px;
-  cursor: pointer;
-}
+nav {display:flex;align-items:center;gap:27px}
+nav a {font-size:9px;font-weight:600;letter-spacing:1.2px;color:var(--navy)}
+nav a:hover {color:var(--gold)}
+.nav-book {background:var(--navy);color:white;padding:15px 20px}
+.menu {display:none;background:none;border:0;font-size:28px;color:var(--navy)}
 
 .hero {
-  min-height: 690px;
-  height: 83vh;
-  max-height: 850px;
-  position: relative;
-  display: flex;
-  align-items: center;
-  padding: 80px 10%;
-  background:
-    linear-gradient(90deg, #06182be8 0%, #06182bb8 45%, #06182b28 100%),
-    url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=2000') center/cover;
-  color: white;
+ min-height:690px;
+ height:85vh;
+ max-height:850px;
+ display:flex;
+ align-items:center;
+ padding:80px 10%;
+ color:white;
+ position:relative;
+ background:
+ linear-gradient(90deg,#06172bed 0%,#06172bbd 50%,#06172b42 100%),
+ url('https://images.unsplash.com/photo-1566073771259-6a8506099945?w=2000') center/cover;
 }
 
-.hero-content {
-  max-width: 680px;
-}
-
-.eyebrow {
-  font-size: 10px;
-  letter-spacing: 5px;
-  color: #c5d2df;
-  margin-bottom: 25px;
-}
-
+.hero-content {max-width:690px}
+.eyebrow {font-size:10px;letter-spacing:5px;color:#c5d2df;margin-bottom:27px}
 .hero h1 {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(49px, 7vw, 88px);
-  line-height: 1.08;
-  font-weight: 400;
-  margin-bottom: 25px;
+ font-family:'Playfair Display',serif;
+ font-size:clamp(52px,7vw,88px);
+ font-weight:400;
+ line-height:1.08;
+ margin-bottom:27px;
 }
-
-.hero h1 span { color: #c3d1df; }
-
-.hero p {
-  font-size: 14px;
-  line-height: 2;
-  color: #e1e8ee;
-  max-width: 440px;
-  margin-bottom: 35px;
-}
+.hero h1 span {color:#b9c9d8}
+.hero p {font-size:14px;line-height:2;color:#e0e7ee;max-width:490px;margin-bottom:34px}
 
 .btn {
-  display: inline-block;
-  padding: 16px 27px;
-  font-size: 10px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  transition: .25s;
-  cursor: pointer;
+ display:inline-block;
+ padding:17px 25px;
+ font-size:9px;
+ font-weight:700;
+ letter-spacing:1.7px;
+ transition:.25s;
 }
+.btn-light {background:white;color:var(--navy)}
+.btn-outline {border:1px solid #ffffff9c;color:white;margin-left:9px}
+.btn:hover {transform:translateY(-3px);background:var(--gold);color:white;border-color:var(--gold)}
 
-.btn-primary {
-  background: white;
-  color: var(--navy);
+.intro {padding:105px 9%;text-align:center}
+.label {font-size:9px;letter-spacing:4px;color:#9b896a;font-weight:700;margin-bottom:19px}
+.heading {font-family:'Playfair Display',serif;font-size:clamp(36px,5vw,57px);font-weight:400;color:var(--navy);line-height:1.2}
+.intro p {max-width:690px;margin:23px auto 0;font-size:13px;line-height:2;color:var(--muted)}
+
+.section {padding:95px 9%}
+.section-heading {margin-bottom:45px}
+.section-heading p {font-size:13px;line-height:1.9;color:var(--muted);max-width:600px;margin-top:17px}
+
+.rooms {background:var(--cream)}
+.room-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.room-card {background:white;overflow:hidden;border:1px solid #e9e6df}
+.room-photo {height:235px;overflow:hidden;background:#e7e9eb}
+.room-photo img {width:100%;height:100%;object-fit:cover;transition:.5s}
+.room-card:hover img {transform:scale(1.05)}
+.room-info {padding:25px}
+.room-info h3 {font-family:'Playfair Display',serif;font-size:22px;font-weight:500;color:var(--navy)}
+.room-info p {font-size:11px;color:var(--muted);margin:9px 0 19px}
+.price {font-family:'Playfair Display',serif;font-size:28px;color:var(--navy)}
+.price small {font-family:'DM Sans',sans-serif;font-size:10px;color:var(--muted)}
+.room-link {
+ display:block;
+ margin-top:20px;
+ padding:13px;
+ text-align:center;
+ background:var(--navy);
+ color:white;
+ font-size:9px;
+ letter-spacing:1.4px;
+ font-weight:700;
 }
+.room-link:hover {background:var(--gold)}
 
-.btn-primary:hover {
-  background: var(--silver);
-  transform: translateY(-2px);
-}
-
-.btn-outline {
-  border: 1px solid #ffffffa0;
-  color: white;
-  margin-left: 10px;
-}
-
-.btn-outline:hover { background: white; color: var(--navy); }
-
-.intro {
-  padding: 95px 10%;
-  text-align: center;
-}
-
-.label {
-  font-size: 10px;
-  letter-spacing: 4px;
-  color: #829bb2;
-  font-weight: 600;
-  margin-bottom: 17px;
-}
-
-.heading {
-  font-family: 'Playfair Display', serif;
-  font-size: clamp(35px, 5vw, 55px);
-  font-weight: 400;
-  color: var(--navy);
-  line-height: 1.2;
-}
-
-.intro p {
-  max-width: 680px;
-  margin: 20px auto 0;
-  font-size: 13px;
-  line-height: 2;
-  color: var(--muted);
-}
-
-.section {
-  padding: 95px 10%;
-}
-
-.section-heading {
-  margin-bottom: 45px;
-}
-
-.section-heading p {
-  color: var(--muted);
-  font-size: 13px;
-  line-height: 1.8;
-  margin-top: 15px;
-  max-width: 570px;
-}
-
-.accommodation {
-  background: var(--light);
-}
-
-.room-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 23px;
-}
-
-.room-card {
-  background: white;
-  overflow: hidden;
-}
-
-.room-card img {
-  width: 100%;
-  height: 255px;
-  object-fit: cover;
-  display: block;
-  transition: transform .5s;
-}
-
-.room-card:hover img { transform: scale(1.04); }
-
-.room-image { overflow: hidden; }
-
-.room-info { padding: 26px; }
-
-.room-info h3 {
-  font-family: 'Playfair Display', serif;
-  font-size: 23px;
-  font-weight: 500;
-  color: var(--navy);
-}
-
-.room-info p {
-  font-size: 12px;
-  line-height: 1.8;
-  color: var(--muted);
-  margin-top: 12px;
-}
-
-.text-link {
-  display: inline-block;
-  color: #57748e;
-  font-size: 10px;
-  letter-spacing: 1px;
-  font-weight: 700;
-  margin-top: 22px;
-}
+.note {font-size:10px;color:var(--muted);margin-top:25px;letter-spacing:.4px}
 
 .split {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 75px;
-  align-items: center;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:75px;
+ align-items:center;
 }
+.split-image {width:100%;height:440px;object-fit:cover}
+.split-content p {font-size:13px;color:var(--muted);line-height:2;margin:20px 0 27px}
 
-.split-image {
-  width: 100%;
-  height: 460px;
-  object-fit: cover;
+.dark {background:var(--navy);color:white}
+.dark .heading {color:white}
+.dark .label {color:#c4ad84}
+.dark .split-content p {color:#c3cfda}
+.dark .btn-light {background:white;color:var(--navy)}
+
+.facilities {background:var(--cream)}
+.facility-grid {display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.facility {
+ background:white;
+ padding:34px 27px;
+ border:1px solid #ebe8e1;
 }
+.facility-number {font-family:'Playfair Display',serif;font-size:27px;color:var(--gold);margin-bottom:17px}
+.facility h3 {font-family:'Playfair Display',serif;font-size:23px;font-weight:400;color:var(--navy);margin-bottom:10px}
+.facility p {font-size:11px;color:var(--muted);line-height:1.9}
 
-.split-content p {
-  font-size: 13px;
-  color: var(--muted);
-  line-height: 2;
-  margin: 20px 0 25px;
-}
-
-.dark-section {
-  background: var(--navy);
-  color: white;
-}
-
-.dark-section .heading { color: white; }
-.dark-section .label { color: #a9bed1; }
-.dark-section .split-content p { color: #c1ced9; }
-
-.feature-image {
-  width: 100%;
-  height: 450px;
-  object-fit: cover;
-}
-
-.restaurant {
-  background: #f4f6f8;
-}
-
-.conference {
-  background: white;
-}
-
-.gallery {
-  background: var(--light);
-}
-
-.gallery-grid {
-  display: grid;
-  grid-template-columns: 1.3fr 1fr 1fr;
-  gap: 14px;
-}
-
-.gallery-grid img {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-}
-
-.gallery-grid img:first-child {
-  grid-row: span 2;
-  height: 514px;
-}
-
-.gallery-grid img:last-child {
-  grid-column: 2 / 4;
-}
+.gallery-grid {display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:13px}
+.gallery-grid img {width:100%;height:230px;object-fit:cover}
+.gallery-grid img:first-child {grid-row:span 2;height:473px}
+.gallery-grid img:last-child {grid-column:2 / 4}
 
 .contact {
-  background:
-    linear-gradient(#071a2de8, #071a2de8),
-    url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1600') center/cover;
-  text-align: center;
-  color: white;
+ background:linear-gradient(#07182bed,#07182bed),
+ url('https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=1600') center/cover;
+ text-align:center;color:white;
+}
+.contact .heading {color:white}
+.contact p {max-width:560px;margin:20px auto 30px;color:#c6d1dc;font-size:13px;line-height:2}
+.contact-details {display:flex;justify-content:center;gap:35px;flex-wrap:wrap;margin:30px 0;color:#dce4ec;font-size:12px}
+.contact-actions {display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.contact-actions .btn-outline {margin:0}
+
+footer {background:#04111f;color:white;padding:65px 9% 25px}
+.footer-grid {display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:45px;padding-bottom:40px}
+.footer-logo {width:210px;height:90px;object-fit:contain;background:#07182b}
+footer h4 {font-size:10px;letter-spacing:2px;margin-bottom:19px}
+footer p,footer a {font-size:11px;line-height:2.5;color:#aab9c8}
+footer a:hover {color:white}
+.footer-bottom {border-top:1px solid #ffffff20;padding-top:22px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#8a9aaa;font-size:10px}
+
+.call-float {
+ position:fixed;
+ bottom:22px;
+ right:20px;
+ z-index:90;
+ background:var(--navy);
+ color:white;
+ padding:15px 21px;
+ border:1px solid #aebdcd;
+ font-size:11px;
+ letter-spacing:.5px;
+ box-shadow:0 5px 20px #0003;
 }
 
-.contact .heading { color: white; }
-
-.contact p {
-  max-width: 550px;
-  margin: 20px auto 30px;
-  color: #ccd6df;
-  font-size: 13px;
-  line-height: 1.9;
+@media(max-width:950px) {
+ header {padding:0 5%}
+ nav {gap:14px}
+ nav a {font-size:8px}
+ .section {padding:75px 7%}
+ .room-grid {grid-template-columns:repeat(2,1fr)}
+ .split {gap:35px}
 }
 
-.contact-actions {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 12px;
-}
-
-.contact-actions .btn-outline { margin: 0; }
-
-footer {
-  background: #041322;
-  color: white;
-  padding: 65px 10% 25px;
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.5fr 1fr 1fr;
-  gap: 50px;
-  padding-bottom: 45px;
-}
-
-.footer-brand {
-  font-family: 'Playfair Display', serif;
-  font-size: 25px;
-  letter-spacing: 2px;
-  color: #c0cfdd;
-}
-
-.footer-brand span {
-  display: block;
-  font-family: 'DM Sans', sans-serif;
-  font-size: 9px;
-  letter-spacing: 5px;
-  margin-top: 7px;
-}
-
-footer h4 {
-  font-size: 11px;
-  letter-spacing: 2px;
-  margin-bottom: 20px;
-}
-
-footer p, footer a {
-  color: #aab8c5;
-  font-size: 11px;
-  line-height: 2.5;
-}
-
-.footer-bottom {
-  border-top: 1px solid #ffffff20;
-  padding-top: 22px;
-  display: flex;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 10px;
-  color: #8799aa;
-  font-size: 10px;
-}
-
-.whatsapp {
-  position: fixed;
-  bottom: 23px;
-  right: 22px;
-  z-index: 90;
-  background: #218c5a;
-  color: white;
-  padding: 15px 19px;
-  border-radius: 50px;
-  font-size: 12px;
-  font-weight: 600;
-  box-shadow: 0 5px 20px #0003;
-}
-
-@media(max-width: 900px) {
-  header { padding: 0 5%; }
-  nav { gap: 14px; }
-  nav a { font-size: 9px; }
-  .nav-cta { padding: 13px; }
-  .section { padding: 75px 7%; }
-  .hero { padding: 70px 7%; }
-  .split { gap: 35px; }
-}
-
-@media(max-width: 700px) {
-  .topbar { padding: 9px 5%; font-size: 9px; }
-  header { height: 78px; }
-  .brand-name { font-size: 19px; }
-  .brand-symbol { font-size: 33px; }
-
-  .menu { display: block; }
-
-  nav {
-    display: none;
-    position: absolute;
-    top: 78px;
-    left: 0;
-    width: 100%;
-    padding: 28px 7%;
-    background: white;
-    flex-direction: column;
-    align-items: stretch;
-    gap: 23px;
-    box-shadow: 0 15px 20px #0001;
-  }
-
-  nav.active { display: flex; }
-  nav a { font-size: 12px; }
-  nav .nav-cta { text-align: center; }
-
-  .hero {
-    height: 700px;
-    min-height: 650px;
-    background-position: 60% center;
-  }
-
-  .hero h1 { font-size: 57px; }
-  .hero p { font-size: 13px; }
-  .btn { padding: 15px 18px; font-size: 9px; }
-
-  .intro { padding: 75px 7%; }
-  .section { padding: 70px 7%; }
-
-  .room-grid { grid-template-columns: 1fr; gap: 25px; }
-  .room-card img { height: 245px; }
-
-  .split {
-    grid-template-columns: 1fr;
-    gap: 35px;
-  }
-
-  .split-image, .feature-image { height: 300px; }
-
-  .gallery-grid {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .gallery-grid img,
-  .gallery-grid img:first-child {
-    height: 180px;
-    grid-row: auto;
-  }
-
-  .gallery-grid img:last-child {
-    grid-column: auto;
-  }
-
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 30px;
-  }
-
-  .footer-bottom { flex-direction: column; }
+@media(max-width:700px) {
+ .topbar {padding:10px 5%;font-size:8px}
+ header {height:82px}
+ .brand img {width:190px;height:68px}
+ .menu {display:block}
+ nav {
+  display:none;
+  position:absolute;
+  top:82px;
+  left:0;
+  width:100%;
+  background:white;
+  padding:28px 7%;
+  flex-direction:column;
+  align-items:stretch;
+  gap:23px;
+  box-shadow:0 15px 20px #0001;
+ }
+ nav.active {display:flex}
+ nav a {font-size:11px}
+ nav .nav-book {text-align:center}
+ .hero {height:720px;min-height:650px;padding:65px 7%;background-position:60% center}
+ .hero h1 {font-size:57px}
+ .hero p {font-size:13px}
+ .btn {padding:15px 17px;font-size:8px}
+ .intro {padding:75px 7%}
+ .section {padding:70px 7%}
+ .room-grid {grid-template-columns:1fr}
+ .room-photo {height:250px}
+ .split {grid-template-columns:1fr;gap:32px}
+ .split-image {height:290px}
+ .facility-grid {grid-template-columns:1fr}
+ .gallery-grid {grid-template-columns:1fr 1fr}
+ .gallery-grid img,.gallery-grid img:first-child {height:175px;grid-row:auto}
+ .gallery-grid img:last-child {grid-column:auto}
+ .footer-grid {grid-template-columns:1fr;gap:28px}
+ .footer-bottom {flex-direction:column}
 }
 </style>
 </head>
@@ -543,203 +255,271 @@ footer p, footer a {
 <body>
 
 <div class="topbar">
-  <span>SKYLINE GRAND HOTEL</span>
-  <span>EXCEPTIONAL HOSPITALITY</span>
+ <span>SKYLINE GRAND HOTEL</span>
+ <span>AVONDALE · LUSAKA · ZAMBIA</span>
 </div>
 
 <header>
-  <a href="#home" class="brand">
-    <div class="brand-symbol">♜</div>
-    <div class="brand-name">
-      SKYLINE
-      <span>GRAND HOTEL</span>
-    </div>
-  </a>
-
-  <button class="menu" onclick="toggleMenu()" aria-label="Toggle navigation">☰</button>
-
-  <nav id="navigation">
-    <a href="#home" onclick="closeMenu()">HOME</a>
-    <a href="#rooms" onclick="closeMenu()">ACCOMMODATION</a>
-    <a href="#restaurant" onclick="closeMenu()">DINING</a>
-    <a href="#pool" onclick="closeMenu()">POOL</a>
-    <a href="#conferences" onclick="closeMenu()">CONFERENCES</a>
-    <a href="#contact" class="nav-cta" onclick="closeMenu()">MAKE AN ENQUIRY</a>
-  </nav>
+ <a href="#home" class="brand">
+  <img src="IMG_2095.jpeg" alt="Skyline Grand Hotel logo">
+ </a>
+ <button class="menu" onclick="toggleMenu()" aria-label="Open navigation">☰</button>
+ <nav id="navigation">
+  <a href="#home" onclick="closeMenu()">HOME</a>
+  <a href="#rooms" onclick="closeMenu()">ROOMS & RATES</a>
+  <a href="#dining" onclick="closeMenu()">DINING</a>
+  <a href="#facilities" onclick="closeMenu()">FACILITIES</a>
+  <a href="#conferences" onclick="closeMenu()">CONFERENCES</a>
+  <a href="#contact" class="nav-book" onclick="closeMenu()">CONTACT US</a>
+ </nav>
 </header>
 
 <main>
 
 <section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">WELCOME TO SKYLINE GRAND HOTEL</div>
-    <h1>Experience<br>Hospitality<br><span>Elevated.</span></h1>
-    <p>A destination for exceptional stays, memorable dining and meaningful experiences. Discover a new standard of hospitality at Skyline Grand Hotel.</p>
-    <a href="#rooms" class="btn btn-primary">DISCOVER OUR HOTEL</a>
-    <a href="#contact" class="btn btn-outline">MAKE AN ENQUIRY</a>
-  </div>
+ <div class="hero-content">
+  <div class="eyebrow">WELCOME TO SKYLINE GRAND HOTEL</div>
+  <h1>Hospitality,<br><span>Elevated.</span></h1>
+  <p>Discover a complete hospitality experience in Avondale, Lusaka. From comfortable accommodation and exceptional dining to leisure and business facilities, welcome to Skyline Grand Hotel.</p>
+  <a href="#rooms" class="btn btn-light">EXPLORE OUR ROOMS</a>
+  <a href="#contact" class="btn btn-outline">MAKE AN ENQUIRY</a>
+ </div>
 </section>
 
 <section class="intro">
-  <div class="label">THE SKYLINE EXPERIENCE</div>
-  <h2 class="heading">A Place To Stay.<br>A Place To Experience.</h2>
-  <p>From comfortable accommodation and inviting dining to leisure and professional events, discover the different experiences that make Skyline Grand Hotel your destination.</p>
+ <div class="label">THE SKYLINE EXPERIENCE</div>
+ <h2 class="heading">More Than A Stay.<br>A Complete Experience.</h2>
+ <p>Whether you are visiting for business, leisure or a relaxing getaway, Skyline Grand Hotel brings accommodation, dining, recreation and professional facilities together under one roof.</p>
 </section>
 
-<section class="section accommodation" id="rooms">
-  <div class="section-heading">
-    <div class="label">ACCOMMODATION</div>
-    <h2 class="heading">Your Space To Unwind.</h2>
-    <p>Discover comfortable accommodation and a welcoming atmosphere designed around your stay.</p>
-  </div>
+<section class="section rooms" id="rooms">
+ <div class="section-heading">
+  <div class="label">ACCOMMODATION & ROOM RATES</div>
+  <h2 class="heading">Find Your Perfect Stay.</h2>
+  <p>Choose from our range of accommodation options, designed to make every visit comfortable and memorable.</p>
+ </div>
 
-  <div class="room-grid">
-    <article class="room-card">
-      <div class="room-image">
-        <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Hotel bedroom">
-      </div>
-      <div class="room-info">
-        <h3>Comfort & Relaxation</h3>
-        <p>Explore comfortable spaces designed for rest and relaxation.</p>
-        <a href="#contact" class="text-link">ENQUIRE ABOUT ROOMS →</a>
-      </div>
-    </article>
+ <div class="room-grid">
 
-    <article class="room-card">
-      <div class="room-image">
-        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900" alt="Elegant hotel room">
-      </div>
-      <div class="room-info">
-        <h3>Elevated Living</h3>
-        <p>Discover thoughtfully presented accommodation for your visit.</p>
-        <a href="#contact" class="text-link">ENQUIRE ABOUT ROOMS →</a>
-      </div>
-    </article>
+  <article class="room-card">
+   <div class="room-photo">
+    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=900" alt="Standard hotel room">
+   </div>
+   <div class="room-info">
+    <h3>Standard Room</h3>
+    <p>Comfortable accommodation for your stay.</p>
+    <div class="price">K1,200 <small>/ night</small></div>
+    <a class="room-link" href="#contact">ENQUIRE ABOUT THIS ROOM →</a>
+   </div>
+  </article>
 
-    <article class="room-card">
-      <div class="room-image">
-        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900" alt="Hotel interior">
-      </div>
-      <div class="room-info">
-        <h3>Make Yourself At Home</h3>
-        <p>Find the right space for your next hotel experience.</p>
-        <a href="#contact" class="text-link">ENQUIRE ABOUT ROOMS →</a>
-      </div>
-    </article>
-  </div>
+  <article class="room-card">
+   <div class="room-photo">
+    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=900" alt="Deluxe hotel room">
+   </div>
+   <div class="room-info">
+    <h3>Deluxe Room</h3>
+    <p>An elevated accommodation experience.</p>
+    <div class="price">K1,500 <small>/ night</small></div>
+    <a class="room-link" href="#contact">ENQUIRE ABOUT THIS ROOM →</a>
+   </div>
+  </article>
+
+  <article class="room-card">
+   <div class="room-photo">
+    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=900" alt="Executive room">
+   </div>
+   <div class="room-info">
+    <h3>Executive Room</h3>
+    <p>Discover another level of comfort.</p>
+    <div class="price">K1,700 <small>/ night</small></div>
+    <a class="room-link" href="#contact">ENQUIRE ABOUT THIS ROOM →</a>
+   </div>
+  </article>
+
+  <article class="room-card">
+   <div class="room-photo">
+    <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=900" alt="Standard suite">
+   </div>
+   <div class="room-info">
+    <h3>Standard Suite</h3>
+    <p>More space for a relaxed hotel experience.</p>
+    <div class="price">K1,900 <small>/ night</small></div>
+    <a class="room-link" href="#contact">ENQUIRE ABOUT THIS ROOM →</a>
+   </div>
+  </article>
+
+  <article class="room-card">
+   <div class="room-photo">
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Executive suite">
+   </div>
+   <div class="room-info">
+    <h3>Executive Suite</h3>
+    <p>Our highest-priced accommodation category.</p>
+    <div class="price">K2,500 <small>/ night</small></div>
+    <a class="room-link" href="#contact">ENQUIRE ABOUT THIS ROOM →</a>
+   </div>
+  </article>
+
+ </div>
+ <p class="note">All room rates are quoted in Zambian Kwacha (ZMW) per night. Please contact the hotel to confirm availability and booking details.</p>
 </section>
 
-<section class="section restaurant" id="restaurant">
-  <div class="split">
-    <img class="split-image" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1100" alt="Restaurant dining experience">
-
-    <div class="split-content">
-      <div class="label">DINING AT SKYLINE</div>
-      <h2 class="heading">Good Food.<br>Great Experiences.</h2>
-      <p>Discover the restaurant at Skyline Grand Hotel. A welcoming dining destination where guests can enjoy food, atmosphere and memorable moments.</p>
-      <a href="#contact" class="btn btn-primary" style="background:var(--navy);color:white;">DINING ENQUIRIES</a>
-    </div>
+<section class="section" id="dining">
+ <div class="split">
+  <img class="split-image" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1100" alt="Restaurant dining">
+  <div class="split-content">
+   <div class="label">RESTAURANT & DINING</div>
+   <h2 class="heading">A Taste Of<br>Something Special.</h2>
+   <p>Enjoy delicious meals in a welcoming dining environment. Whether you are joining us for a meal or enjoying time with friends and family, discover dining at Skyline Grand Hotel.</p>
+   <a href="#contact" class="btn btn-light" style="background:var(--navy);color:white">DINING ENQUIRIES</a>
   </div>
+ </div>
 </section>
 
-<section class="section dark-section" id="pool">
-  <div class="split">
-    <div class="split-content">
-      <div class="label">LEISURE & RELAXATION</div>
-      <h2 class="heading">Take A Moment.<br>Enjoy The Pool.</h2>
-      <p>Slow down and enjoy a refreshing experience at the Skyline Grand Hotel swimming pool. Make time for relaxation during your visit.</p>
-      <a href="#contact" class="btn btn-primary">ENQUIRE NOW</a>
-    </div>
-
-    <img class="feature-image" src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1100" alt="Swimming pool">
+<section class="section dark">
+ <div class="split">
+  <div class="split-content">
+   <div class="label">THE SKYLINE BAR</div>
+   <h2 class="heading">Good Company.<br>Great Atmosphere.</h2>
+   <p>Unwind and enjoy refreshing drinks at the Skyline Grand Hotel bar. A place to relax, connect and make the most of your time with us.</p>
+   <a href="#contact" class="btn btn-light">VISIT THE HOTEL</a>
   </div>
+  <img class="feature-image split-image" src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1100" alt="Bar interior">
+ </div>
 </section>
 
-<section class="section conference" id="conferences">
-  <div class="split">
-    <img class="split-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1100" alt="Professional meeting space">
+<section class="section" id="facilities">
+ <div class="section-heading">
+  <div class="label">MORE TO EXPERIENCE</div>
+  <h2 class="heading">Everything Under One Roof.</h2>
+  <p>Enjoy a range of facilities designed to complement your stay, whether you are here to relax, stay active or do business.</p>
+ </div>
 
-    <div class="split-content">
-      <div class="label">MEETINGS & EVENTS</div>
-      <h2 class="heading">Where Business<br>Comes Together.</h2>
-      <p>Host your next professional gathering at Skyline Grand Hotel. Our conference facilities provide a venue for meetings, corporate events and business occasions.</p>
-      <a href="#contact" class="btn btn-primary" style="background:var(--navy);color:white;">CONFERENCE ENQUIRIES</a>
-    </div>
-  </div>
+ <div class="facility-grid">
+  <article class="facility">
+   <div class="facility-number">01</div>
+   <h3>Swimming Pool</h3>
+   <p>Take a break, cool off and enjoy a refreshing leisure experience.</p>
+  </article>
+
+  <article class="facility">
+   <div class="facility-number">02</div>
+   <h3>Fitness & Gym</h3>
+   <p>Stay active with the hotel's fully equipped gym facilities.</p>
+  </article>
+
+  <article class="facility">
+   <div class="facility-number">03</div>
+   <h3>Restaurant</h3>
+   <p>Enjoy delicious meals and welcoming dining experiences.</p>
+  </article>
+
+  <article class="facility">
+   <div class="facility-number">04</div>
+   <h3>Bar</h3>
+   <p>Relax and enjoy refreshing drinks in a welcoming atmosphere.</p>
+  </article>
+
+  <article class="facility">
+   <div class="facility-number">05</div>
+   <h3>Accommodation</h3>
+   <p>Explore five accommodation categories to suit your stay.</p>
+  </article>
+
+  <article class="facility">
+   <div class="facility-number">06</div>
+   <h3>Conference Facilities</h3>
+   <p>Modern facilities for meetings, corporate gatherings and professional events.</p>
+  </article>
+ </div>
 </section>
 
-<section class="section gallery">
-  <div class="section-heading">
-    <div class="label">A CLOSER LOOK</div>
-    <h2 class="heading">Discover Skyline.</h2>
-    <p>A glimpse into the experiences awaiting you at Skyline Grand Hotel.</p>
+<section class="section dark" id="conferences">
+ <div class="split">
+  <img class="split-image" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1100" alt="Conference meeting space">
+  <div class="split-content">
+   <div class="label">BUSINESS & EVENTS</div>
+   <h2 class="heading">Where Business<br>Comes Together.</h2>
+   <p>Bring people together at Skyline Grand Hotel. Our modern conference facilities provide a setting for business meetings, corporate gatherings and professional events.</p>
+   <a href="#contact" class="btn btn-light">CONFERENCE ENQUIRIES</a>
   </div>
+ </div>
+</section>
 
-  <div class="gallery-grid">
-    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000" alt="Hotel exterior">
-    <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800" alt="Hotel interior">
-    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="Restaurant">
-    <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000" alt="Swimming pool">
-  </div>
+<section class="section rooms">
+ <div class="section-heading">
+  <div class="label">A CLOSER LOOK</div>
+  <h2 class="heading">Discover Skyline.</h2>
+  <p>Explore the atmosphere and experiences awaiting you at Skyline Grand Hotel.</p>
+ </div>
+
+ <div class="gallery-grid">
+  <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=1000" alt="Hotel">
+  <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800" alt="Hotel room">
+  <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800" alt="Dining">
+  <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1000" alt="Pool">
+ </div>
+ <p class="note">Photography shown is illustrative and will be replaced with official Skyline Grand Hotel photographs.</p>
 </section>
 
 <section class="section contact" id="contact">
-  <div class="label">YOUR SKYLINE EXPERIENCE BEGINS HERE</div>
-  <h2 class="heading">We Look Forward<br>To Welcoming You.</h2>
-  <p>Planning a stay, dining experience, day by the pool or professional event? Get in touch with our team to make an enquiry.</p>
+ <div class="label">YOUR SKYLINE EXPERIENCE BEGINS HERE</div>
+ <h2 class="heading">We Look Forward<br>To Welcoming You.</h2>
+ <p>Contact our team for room availability, reservations, dining enquiries, conference bookings and more.</p>
 
-  <div class="contact-actions">
-    <a href="mailto:info@skylinegrandhotel.com" class="btn btn-primary">SEND AN EMAIL</a>
-    <a href="#rooms" class="btn btn-outline">EXPLORE ACCOMMODATION</a>
-  </div>
+ <div class="contact-details">
+  <span>Imboswa Road, Avondale, Lusaka</span>
+  <a href="tel:0574867690">0574867690</a>
+  <a href="mailto:skylinegrandhotelltd@gmail.com">skylinegrandhotelltd@gmail.com</a>
+ </div>
+
+ <div class="contact-actions">
+  <a href="tel:0574867690" class="btn btn-light">CALL THE HOTEL</a>
+  <a href="mailto:skylinegrandhotelltd@gmail.com" class="btn btn-outline">SEND AN EMAIL</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=Imboswa+Road+Avondale+Lusaka+Zambia" target="_blank" class="btn btn-outline">FIND US</a>
+ </div>
 </section>
 
 </main>
 
 <footer>
-  <div class="footer-grid">
-    <div>
-      <div class="footer-brand">
-        SKYLINE
-        <span>GRAND HOTEL</span>
-      </div>
-      <p style="margin-top:20px;max-width:280px;">
-        Accommodation, dining, leisure and professional hospitality experiences.
-      </p>
-    </div>
-
-    <div>
-      <h4>EXPLORE</h4>
-      <p><a href="#rooms">Accommodation</a></p>
-      <p><a href="#restaurant">Restaurant</a></p>
-      <p><a href="#pool">Swimming Pool</a></p>
-      <p><a href="#conferences">Conferences</a></p>
-    </div>
-
-    <div>
-      <h4>GET IN TOUCH</h4>
-      <p><a href="#contact">Reservations & Enquiries</a></p>
-      <p><a href="#contact">Contact the Hotel</a></p>
-      <p><a href="#contact">Location</a></p>
-    </div>
+ <div class="footer-grid">
+  <div>
+   <img src="IMG_2095.jpeg" class="footer-logo" alt="Skyline Grand Hotel">
+   <p style="margin-top:17px;max-width:280px">More than a stay. A complete experience.</p>
   </div>
 
-  <div class="footer-bottom">
-    <span>© 2026 Skyline Grand Hotel. All Rights Reserved.</span>
-    <span>Website by Digital Forge.</span>
+  <div>
+   <h4>EXPLORE</h4>
+   <p><a href="#rooms">Accommodation & Rates</a></p>
+   <p><a href="#dining">Restaurant</a></p>
+   <p><a href="#facilities">Facilities</a></p>
+   <p><a href="#conferences">Conferences</a></p>
   </div>
+
+  <div>
+   <h4>CONTACT</h4>
+   <p><a href="tel:0574867690">0574867690</a></p>
+   <p><a href="mailto:skylinegrandhotelltd@gmail.com">Email the Hotel</a></p>
+   <p>Imboswa Road, Avondale, Lusaka</p>
+  </div>
+ </div>
+
+ <div class="footer-bottom">
+  <span>© 2026 Skyline Grand Hotel. All rights reserved.</span>
+  <span>Website by Digital Forge.</span>
+ </div>
 </footer>
 
-<!-- Replace the number with the hotel's actual WhatsApp number -->
-<a href="https://wa.me/260XXXXXXXXX" class="whatsapp">WhatsApp Us ↗</a>
+<a href="tel:0574867690" class="call-float">CALL THE HOTEL ↗</a>
 
 <script>
 function toggleMenu() {
-  document.getElementById('navigation').classList.toggle('active');
+ document.getElementById('navigation').classList.toggle('active');
 }
-
 function closeMenu() {
-  document.getElementById('navigation').classList.remove('active');
+ document.getElementById('navigation').classList.remove('active');
 }
 </script>
 
