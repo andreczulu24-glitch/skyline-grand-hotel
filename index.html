@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
 :root {
   --navy:#07182d;
@@ -29,7 +30,7 @@ header{background:var(--navy);border-bottom:1px solid var(--border);padding:17px
 nav{display:flex;gap:25px;align-items:center}
 nav a{font-family:'Playfair Display',Georgia,serif;color:var(--muted);font-size:16px;transition:.3s}
 nav a:hover{color:var(--white)}
-.hero{min-height:690px;display:flex;align-items:center;padding:90px 9%;background:linear-gradient(90deg,rgba(7,24,45,.92),rgba(7,24,45,.62)),url("c4bfb38b-475b-4233-a4ea-09fdcf1cbc31.jpeg") center/cover}
+.hero{min-height:690px;display:flex;align-items:center;padding:90px 9%;background:linear-gradient(90deg,rgba(7,24,45,.92),rgba(7,24,45,.62)),url("c4bfb38b-475b-4233-a4ea-09fdcf1cbc31.JPG") center/cover}
 .hero-content{max-width:750px}
 .eyebrow{color:var(--silver);letter-spacing:4px;text-transform:uppercase;font-size:12px;margin-bottom:20px}
 h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(43px,7vw,76px);line-height:1.12;font-weight:normal;margin-bottom:25px}
@@ -42,7 +43,7 @@ section{padding:90px 9%;background:var(--navy);scroll-margin-top:110px}
 h2{font-size:clamp(32px,5vw,46px);font-weight:normal;line-height:1.2}
 .section-heading p{color:var(--muted);max-width:650px;margin:15px auto 0;font-size:16px}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.about-image{min-height:470px;background:url("ebb29250-a044-4fb5-9426-769d409fd16c.jpeg") center/cover}
+.about-image{min-height:470px;background:url("30c8284e-41f3-4035-8e8b-40cd85dbb2d7.JPG") center/cover}
 .about-text h2{margin-bottom:22px}
 .about-text p{color:var(--muted);margin-bottom:17px;font-size:16px}
 .about-ending{font-family:'Playfair Display',Georgia,serif;color:var(--silver)}
@@ -63,9 +64,9 @@ h2{font-size:clamp(32px,5vw,46px);font-weight:normal;line-height:1.2}
 .facility-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
 .facility-card{padding:25px;background:var(--navy-card);border:1px solid var(--border);transition:.3s}
 .facility-card:hover{border-color:var(--silver)}
-.facility-card img{width:100%;height:230px;object-fit:cover;margin-bottom:20px}
-.facility-gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.facility-gallery img{height:175px}
+.facility-card>img{width:100%;height:230px;object-fit:cover;margin-bottom:20px}
+.facility-gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px}
+.facility-gallery img{width:100%;height:175px;object-fit:cover}
 .facility-number{color:var(--silver);font-size:12px;letter-spacing:3px;margin-bottom:20px}
 .facility-card h3{font-size:26px;font-weight:normal;margin-bottom:12px}
 .facility-card h4{color:var(--silver);font-size:16px;font-weight:normal;font-style:italic;margin-bottom:13px}
@@ -73,7 +74,7 @@ h2{font-size:clamp(32px,5vw,46px);font-weight:normal;line-height:1.2}
 .facility-card ul{color:var(--muted);padding-left:20px;font-size:14px;margin-top:12px}
 .facility-card li{margin-bottom:8px}
 .service-price{color:var(--silver);font-size:18px;font-weight:bold}
-.conference{background:linear-gradient(rgba(7,24,45,.91),rgba(7,24,45,.95)),url("380eb2e0-cbda-4826-913e-5c42f7487ffc.jpeg") center/cover;text-align:center}
+.conference{background:linear-gradient(rgba(7,24,45,.91),rgba(7,24,45,.95)),url("380eb2e0-cbda-4826-913e-5c42f7487ffc.JPG") center/cover;text-align:center}
 .conference p{max-width:700px;color:#d0d7df;margin:20px auto 30px;font-size:17px}
 .contact-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .contact-card{padding:30px;background:var(--navy-card);border:1px solid var(--border)}
@@ -104,6 +105,7 @@ nav a{font-size:12px}
 }
 </style>
 </head>
+
 <body>
 <header>
 <a href="#home" class="logo">
@@ -153,18 +155,22 @@ nav a{font-size:12px}
 <div class="room-grid">
 
 <article class="room-card">
-<img class="room-photo" src="ebb29250-a044-4fb5-9426-769d409fd16c.jpeg" alt="Standard room">
+<img class="room-photo" src="30c8284e-41f3-4035-8e8b-40cd85dbb2d7.JPG" alt="Standard room">
 <h3>Standard Room</h3>
 <div class="room-subtitle">Comfort Meets Elegance</div>
 <p class="room-description">Enjoy a comfortable stay in our beautifully furnished Standard Room, featuring a queen-size bed, air conditioning, Smart TV, fridge and outstanding views.</p>
 <div class="amenities-title">Room amenities include:</div>
 <ul>
-<li>Hot and cold water</li><li>Hair dryer</li><li>Iron and ironing board</li>
+<li>Hot and cold water</li>
+<li>Hair dryer</li>
+<li>Iron and ironing board</li>
 <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
 <li>Two complimentary bottles of drinking water</li>
 <li>Complimentary full English breakfast served buffet-style</li>
-<li>Complimentary toothbrush</li><li>Complimentary toothpaste</li>
-<li>Complimentary shampoo</li><li>Complimentary shower gel</li>
+<li>Complimentary toothbrush</li>
+<li>Complimentary toothpaste</li>
+<li>Complimentary shampoo</li>
+<li>Complimentary shower gel</li>
 <li>Complimentary shower caps</li>
 </ul>
 <p class="room-description">Enjoy comfort, convenience and exceptional hospitality at Skyline Grand Hotel.</p>
@@ -172,19 +178,23 @@ nav a{font-size:12px}
 </article>
 
 <article class="room-card">
-<img class="room-photo" src="b4d260c6-1133-4d6a-b794-64bc3c5f7a66.jpeg" alt="Deluxe room">
+<img class="room-photo" src="9cb9d7b7-7a99-48c4-8526-2396ea6c0ff9.JPG" alt="Deluxe room">
 <h3>Deluxe Room</h3>
 <div class="room-subtitle">More Space, More Comfort</div>
 <p class="room-description">Enjoy extra space and relaxation in our Deluxe Room, featuring a spacious double bed, larger than the Standard Room bed, comfortably accommodating two guests.</p>
 <div class="amenities-title">Room amenities include:</div>
 <ul>
-<li>Air conditioning and Smart TV</li><li>In-room fridge</li><li>Hot and cold water</li>
+<li>Air conditioning and Smart TV</li>
+<li>In-room fridge</li>
+<li>Hot and cold water</li>
 <li>Hair dryer, iron and ironing board</li>
 <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
 <li>Two complimentary bottles of drinking water</li>
 <li>Complimentary full English breakfast served buffet-style</li>
-<li>Complimentary toothbrush</li><li>Complimentary toothpaste</li>
-<li>Complimentary shampoo</li><li>Complimentary shower gel</li>
+<li>Complimentary toothbrush</li>
+<li>Complimentary toothpaste</li>
+<li>Complimentary shampoo</li>
+<li>Complimentary shower gel</li>
 <li>Complimentary shower caps</li>
 </ul>
 <p class="room-description">Enjoy more space, comfort and a memorable stay at Skyline Grand Hotel.</p>
@@ -193,22 +203,26 @@ nav a{font-size:12px}
 
 <article class="room-card">
 <div class="room-gallery">
-<img src="0e529ff2-7ae2-4224-b11a-166bc576423f.jpeg" alt="Standard suite living area">
-<img src="3529fd32-33b0-49ef-a44c-edb281c8ebbd.jpeg" alt="Standard suite kitchen">
+<img src="0e529ff2-7ae2-4224-b11a-166bc576423f.JPG" alt="Standard suite">
+<img src="3529fd32-33b0-49ef-a44c-edb281c8ebbd.JPG" alt="Suite kitchen">
 </div>
 <h3>Standard Suite</h3>
 <div class="room-subtitle">Space, Luxury & Comfort</div>
 <p class="room-description">Experience elevated comfort in our spacious Standard Suite, offering more room to relax and unwind. Beautifully furnished with a comfortable double bed, it provides the perfect setting for both short and extended stays.</p>
 <div class="amenities-title">Room amenities include:</div>
 <ul>
-<li>Air conditioning and Smart TV</li><li>Private fully equipped kitchen with a stove and microwave</li>
-<li>In-room fridge</li><li>Hot and cold water</li>
+<li>Air conditioning and Smart TV</li>
+<li>Private fully equipped kitchen with a stove and microwave</li>
+<li>In-room fridge</li>
+<li>Hot and cold water</li>
 <li>Hair dryer, iron and ironing board</li>
 <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
 <li>Two complimentary bottles of drinking water</li>
 <li>Complimentary full English breakfast served buffet-style</li>
-<li>Complimentary toothbrush</li><li>Complimentary toothpaste</li>
-<li>Complimentary shampoo</li><li>Complimentary shower gel</li>
+<li>Complimentary toothbrush</li>
+<li>Complimentary toothpaste</li>
+<li>Complimentary shampoo</li>
+<li>Complimentary shower gel</li>
 <li>Complimentary shower caps</li>
 </ul>
 <p class="room-description">Enjoy extra space, modern convenience and exceptional hospitality at Skyline Grand Hotel.</p>
@@ -216,19 +230,23 @@ nav a{font-size:12px}
 </article>
 
 <article class="room-card">
-<img class="room-photo" src="9cb9d7b7-7a99-48c4-8526-2396ea6c0ff9.jpeg" alt="Executive room with large windows">
+<img class="room-photo" src="7f679cdd-6f1e-4eae-aab4-5b27b6ccd96d.JPG" alt="Executive room">
 <h3>Executive Room</h3>
 <div class="room-subtitle">Luxury, Space & Breathtaking Views</div>
 <p class="room-description">Experience premium comfort in our beautifully furnished Executive Room, designed to offer an exceptional stay. Enjoy spacious accommodation, a comfortable double bed and stunning floor-to-ceiling glass windows offering uninterrupted panoramic views of the city.</p>
 <div class="amenities-title">Room amenities include:</div>
 <ul>
-<li>Air conditioning and Smart TV</li><li>In-room fridge</li><li>Hot and cold water</li>
+<li>Air conditioning and Smart TV</li>
+<li>In-room fridge</li>
+<li>Hot and cold water</li>
 <li>Hair dryer, iron and ironing board</li>
 <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
 <li>Two complimentary bottles of drinking water</li>
 <li>Complimentary full English breakfast served buffet-style</li>
-<li>Complimentary toothbrush</li><li>Complimentary toothpaste</li>
-<li>Complimentary shampoo</li><li>Complimentary shower gel</li>
+<li>Complimentary toothbrush</li>
+<li>Complimentary toothpaste</li>
+<li>Complimentary shampoo</li>
+<li>Complimentary shower gel</li>
 <li>Complimentary shower caps</li>
 </ul>
 <p class="room-description">Enjoy a perfect combination of elegance, comfort and breathtaking city views at Skyline Grand Hotel.</p>
@@ -237,27 +255,36 @@ nav a{font-size:12px}
 
 <article class="room-card">
 <div class="room-gallery">
-<img src="7f679cdd-6f1e-4eae-aab4-5b27b6ccd96d.jpeg" alt="Executive suite bedroom">
-<img src="f81635d4-78fa-4b59-b563-9571387cc34e.jpeg" alt="Executive suite balcony">
+<img src="b4d260c6-1133-4d6a-b794-64bc3c5f7a66.JPG" alt="Executive suite bedroom">
+<img src="f81635d4-78fa-4b59-b563-9571387cc34e.JPG" alt="Executive suite balcony">
 </div>
 <h3>Executive Suite</h3>
 <div class="room-subtitle">The Ultimate Luxury Experience</div>
 <p class="room-description">Experience spacious luxury in our beautifully designed Executive Suite, perfect for families, groups or guests seeking extra comfort and privacy. Featuring two separate bedrooms, a private balcony and a fully equipped kitchen, this suite offers the perfect home-away-from-home experience.</p>
 <div class="amenities-title">Suite amenities include:</div>
 <ul>
-<li>Two spacious bedrooms</li><li>Private balcony</li><li>Fully equipped kitchen</li>
-<li>Stove and microwave</li><li>In-room fridge</li><li>Air conditioning and Smart TVs</li>
-<li>Hot and cold water</li><li>Hair dryer</li><li>Iron and ironing board</li>
+<li>Two spacious bedrooms</li>
+<li>Private balcony</li>
+<li>Fully equipped kitchen</li>
+<li>Stove and microwave</li>
+<li>In-room fridge</li>
+<li>Air conditioning and Smart TVs</li>
+<li>Hot and cold water</li>
+<li>Hair dryer</li>
+<li>Iron and ironing board</li>
 <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
 <li>Two complimentary bottles of drinking water</li>
 <li>Complimentary full English breakfast served buffet-style</li>
-<li>Complimentary toothbrush</li><li>Complimentary toothpaste</li>
-<li>Complimentary shampoo</li><li>Complimentary shower gel</li>
+<li>Complimentary toothbrush</li>
+<li>Complimentary toothpaste</li>
+<li>Complimentary shampoo</li>
+<li>Complimentary shower gel</li>
 <li>Complimentary shower caps</li>
 </ul>
 <p class="room-description">Enjoy the perfect blend of space, privacy, convenience and luxury at Skyline Grand Hotel.</p>
 <div class="price">K2,500 <small>/ night</small></div>
 </article>
+
 </div>
 <div class="section-heading" style="margin-top:45px;margin-bottom:0">
 <p><em>Experience comfort. Embrace luxury. Discover Skyline.</em></p>
@@ -272,8 +299,9 @@ nav a{font-size:12px}
 </div>
 
 <div class="facility-grid">
+
 <article class="facility-card">
-<img src="5bbfd51f-1fe1-4958-89c4-ff71036f0f79.jpeg" alt="Skyline Grand Hotel restaurant">
+<img src="5bbfd51f-1fe1-4958-89c4-ff71036f0f79.JPG" alt="Skyline Grand Hotel restaurant">
 <div class="facility-number">01 / DINING</div>
 <h3>Restaurant</h3>
 <h4>A Taste Worth Experiencing</h4>
@@ -281,7 +309,7 @@ nav a{font-size:12px}
 </article>
 
 <article class="facility-card">
-<img src="bc4cea12-416f-4dea-ac18-b32da01fb111.jpeg" alt="Skyline Grand Hotel bar">
+<img src="bc4cea12-416f-4dea-ac18-b32da01fb111.JPG" alt="Skyline Grand Hotel bar">
 <div class="facility-number">02 / ENTERTAINMENT</div>
 <h3>Our Two Bars</h3>
 <h4>Drinks, Vibes & Good Times</h4>
@@ -290,8 +318,8 @@ nav a{font-size:12px}
 
 <article class="facility-card">
 <div class="facility-gallery">
-<img src="380eb2e0-cbda-4826-913e-5c42f7487ffc.jpeg" alt="Conference meeting setup">
-<img src="22b9d751-21d3-4af5-be53-3c6171786174.jpeg" alt="Conference hall">
+<img src="380eb2e0-cbda-4826-913e-5c42f7487ffc.JPG" alt="Conference room">
+<img src="22b9d751-21d3-4af5-be53-3c6171786174.JPG" alt="Conference facilities">
 </div>
 <div class="facility-number">03 / BUSINESS & EVENTS</div>
 <h3>Conference Facilities</h3>
@@ -302,8 +330,8 @@ nav a{font-size:12px}
 
 <article class="facility-card">
 <div class="facility-gallery">
-<img src="c4bfb38b-475b-4233-a4ea-09fdcf1cbc31.jpeg" alt="Hotel swimming pool">
-<img src="d4761fd5-a7bd-4c34-b770-e95e1d7b7191.jpeg" alt="Poolside outdoor seating">
+<img src="c4bfb38b-475b-4233-a4ea-09fdcf1cbc31.JPG" alt="Hotel swimming pool">
+<img src="d4761fd5-a7bd-4c34-b770-e95e1d7b7191.JPG" alt="Poolside area">
 </div>
 <div class="facility-number">04 / LEISURE</div>
 <h3>Swimming Pool</h3>
@@ -317,8 +345,8 @@ nav a{font-size:12px}
 
 <article class="facility-card">
 <div class="facility-gallery">
-<img src="0fa68e4a-d547-4264-914d-160dd00ac68e.jpeg" alt="Hotel gym equipment">
-<img src="daef95ac-4c79-4a3e-b427-a0530d49866f.jpeg" alt="Hotel gym">
+<img src="0fa68e4a-d547-4264-914d-160dd00ac68e.JPG" alt="Hotel gym equipment">
+<img src="4f907248-6529-4502-aa24-d5f3b175a37a.JPG" alt="Hotel gym">
 </div>
 <div class="facility-number">05 / WELLNESS</div>
 <h3>Fully Equipped Gym</h3>
@@ -329,6 +357,7 @@ nav a{font-size:12px}
 <li>Monthly membership: <span class="service-price">K550</span></li>
 </ul>
 </article>
+
 </div>
 </section>
 
@@ -349,7 +378,9 @@ nav a{font-size:12px}
 <div class="contact-card">
 <h3>Find Us</h3>
 <p>Imboswa Road, Avondale, Lusaka, Zambia</p>
-<p style="margin-top:15px"><a href="https://www.google.com/maps/search/?api=1&query=Skyline+Grand+Hotel+Avondale+Lusaka" target="_blank" rel="noopener">Get Directions ↗</a></p>
+<p style="margin-top:15px">
+<a href="https://www.google.com/maps/search/?api=1&query=Skyline+Grand+Hotel+Avondale+Lusaka" target="_blank" rel="noopener">Get Directions ↗</a>
+</p>
 </div>
 <div class="contact-card">
 <h3>Call Us</h3>
