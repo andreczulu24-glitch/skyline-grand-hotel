@@ -43,7 +43,7 @@ section{padding:90px 9%;background:var(--navy);scroll-margin-top:110px}
 h2{font-size:clamp(32px,5vw,46px);font-weight:normal;line-height:1.2}
 .section-heading p{color:var(--muted);max-width:650px;margin:15px auto 0;font-size:16px}
 .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
-.about-image{min-height:470px;background:url("30c8284e-41f3-4035-8e8b-40cd85dbb2d7.JPG") center/cover}
+.about-image{min-height:470px;background:url("70b9baaf-2716-402c-8e31-41bf7bbe053a.JPG") center/cover}
 .about-text h2{margin-bottom:22px}
 .about-text p{color:var(--muted);margin-bottom:17px;font-size:16px}
 .about-ending{font-family:'Playfair Display',Georgia,serif;color:var(--silver)}
@@ -51,8 +51,8 @@ h2{font-size:clamp(32px,5vw,46px);font-weight:normal;line-height:1.2}
 .room-card{background:var(--navy-card);border:1px solid var(--border);padding:22px;display:flex;flex-direction:column;transition:.3s}
 .room-card:hover{border-color:var(--silver);transform:translateY(-4px)}
 .room-photo{width:100%;height:210px;object-fit:cover;margin-bottom:20px}
-.room-gallery{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-bottom:20px}
-.room-gallery img{width:100%;height:130px;object-fit:cover}
+.room-gallery{display:flex;flex-direction:column;gap:10px;margin-bottom:20px}
+.room-gallery img{width:100%;height:230px;object-fit:cover}
 .room-card h3{font-size:25px;font-weight:normal;line-height:1.3;margin-bottom:10px}
 .room-subtitle{color:var(--silver);font-size:14px;font-style:italic;margin-bottom:17px}
 .room-description{color:var(--muted);font-size:14px;margin-bottom:22px}
@@ -155,7 +155,10 @@ nav a{font-size:12px}
 <div class="room-grid">
 
 <article class="room-card">
-<img class="room-photo" src="30c8284e-41f3-4035-8e8b-40cd85dbb2d7.JPG" alt="Standard room">
+<div class="room-gallery">
+<img src="fad36f79-a5a4-4bc1-8974-02e80c5427d8.JPG" alt="Standard Room">
+<img src="6c2b9848-0a4a-414c-a13c-24eed2ab8343.JPG" alt="Standard Room">
+</div>
 <h3>Standard Room</h3>
 <div class="room-subtitle">Comfort Meets Elegance</div>
 <p class="room-description">Enjoy a comfortable stay in our beautifully furnished Standard Room, featuring a queen-size bed, air conditioning, Smart TV, fridge and outstanding views.</p>
@@ -178,7 +181,11 @@ nav a{font-size:12px}
 </article>
 
 <article class="room-card">
-<img class="room-photo" src="9cb9d7b7-7a99-48c4-8526-2396ea6c0ff9.JPG" alt="Deluxe room">
+<div class="room-gallery">
+<img src="766d9398-4b72-495a-8e39-e8a914250bad.JPG" alt="Deluxe Room">
+<img src="7f679cdd-6f1e-4eae-aab4-5b27b6ccd96d.JPG" alt="Deluxe Room">
+<img src="f90b692f-bff9-44a9-8ec4-c739b1aa5b74.JPG" alt="Deluxe Room">
+</div>
 <h3>Deluxe Room</h3>
 <div class="room-subtitle">More Space, More Comfort</div>
 <p class="room-description">Enjoy extra space and relaxation in our Deluxe Room, featuring a spacious double bed, larger than the Standard Room bed, comfortably accommodating two guests.</p>
@@ -203,8 +210,9 @@ nav a{font-size:12px}
 
 <article class="room-card">
 <div class="room-gallery">
-<img src="0e529ff2-7ae2-4224-b11a-166bc576423f.JPG" alt="Standard suite">
-<img src="3529fd32-33b0-49ef-a44c-edb281c8ebbd.JPG" alt="Suite kitchen">
+<img src="30c8284e-41f3-4035-8e8b-40cd85dbb2d7.JPG" alt="Standard Suite">
+<img src="c66d8c55-6ab9-489e-99d6-fa01ca1863b7.JPG" alt="Standard Suite">
+<img src="3529fd32-33b0-49ef-a44c-edb281c8ebbd.JPG" alt="Standard Suite">
 </div>
 <h3>Standard Suite</h3>
 <div class="room-subtitle">Space, Luxury & Comfort</div>
@@ -230,7 +238,11 @@ nav a{font-size:12px}
 </article>
 
 <article class="room-card">
-<img class="room-photo" src="7f679cdd-6f1e-4eae-aab4-5b27b6ccd96d.JPG" alt="Executive room">
+<div class="room-gallery">
+<img src="ebb29250-a044-4fb5-9426-769d409fd16c.JPG" alt="Executive Room">
+<img src="c9d35633-a962-4a91-aaee-b2d7d12d41a0.JPG" alt="Executive Room">
+<img src="9cb9d7b7-7a99-48c4-8526-2396ea6c0ff9.JPG" alt="Executive Room">
+</div>
 <h3>Executive Room</h3>
 <div class="room-subtitle">Luxury, Space & Breathtaking Views</div>
 <p class="room-description">Experience premium comfort in our beautifully furnished Executive Room, designed to offer an exceptional stay. Enjoy spacious accommodation, a comfortable double bed and stunning floor-to-ceiling glass windows offering uninterrupted panoramic views of the city.</p>
@@ -255,8 +267,9 @@ nav a{font-size:12px}
 
 <article class="room-card">
 <div class="room-gallery">
-<img src="b4d260c6-1133-4d6a-b794-64bc3c5f7a66.JPG" alt="Executive suite bedroom">
-<img src="f81635d4-78fa-4b59-b563-9571387cc34e.JPG" alt="Executive suite balcony">
+<img src="b4d260c6-1133-4d6a-b794-64bc3c5f7a66.JPG" alt="Executive Suite">
+<img src="f81635d4-78fa-4b59-b563-9571387cc34e.JPG" alt="Executive Suite">
+<img src="4491bfe0-1fe5-451a-8b0d-35b8028a9594.JPG" alt="Executive Suite">
 </div>
 <h3>Executive Suite</h3>
 <div class="room-subtitle">The Ultimate Luxury Experience</div>
