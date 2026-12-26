@@ -4,36 +4,46 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Skyline Grand Hotel, Avondale, Lusaka. Experience comfort, embrace luxury and discover exceptional hospitality.">
 <title>Skyline Grand Hotel | Lusaka</title>
-<meta name="description" content="Experience refined comfort and exceptional hospitality at Skyline Grand Hotel, Avondale, Lusaka.">
+
 <style>
 :root {
   --navy: #07182d;
-  --navy-light: #102944;
-  --navy-card: #0c223b;
+  --navy-deep: #051225;
+  --navy-card: #102640;
   --silver: #c5ccd5;
   --white: #f7f8fa;
-  --muted: #aeb9c7;
-  --border: rgba(197,204,213,.2);
+  --muted: #b6c1ce;
+  --border: rgba(197,204,213,.24);
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+}
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Georgia, "Times New Roman", serif;
   background: var(--navy);
   color: var(--white);
   line-height: 1.7;
 }
 
-a { color: inherit; text-decoration: none; }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
 header {
   background: var(--navy);
   border-bottom: 1px solid var(--border);
-  padding: 16px 7%;
+  padding: 17px 7%;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -45,17 +55,17 @@ header {
 .logo {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 15px;
 }
 
 .logo img {
-  width: 54px;
-  height: 54px;
+  width: 55px;
+  height: 55px;
   object-fit: contain;
 }
 
 .logo span {
-  font-size: 16px;
+  font-size: 19px;
   font-weight: bold;
   letter-spacing: 2px;
 }
@@ -68,11 +78,13 @@ nav {
 
 nav a {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 16px;
   transition: .3s;
 }
 
-nav a:hover { color: var(--silver); }
+nav a:hover {
+  color: var(--white);
+}
 
 .hero {
   min-height: 690px;
@@ -84,7 +96,9 @@ nav a:hover { color: var(--silver); }
     url("https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=2000&q=85") center/cover;
 }
 
-.hero-content { max-width: 720px; }
+.hero-content {
+  max-width: 750px;
+}
 
 .eyebrow {
   color: var(--silver);
@@ -95,8 +109,7 @@ nav a:hover { color: var(--silver); }
 }
 
 h1 {
-  font-family: Georgia, serif;
-  font-size: clamp(42px, 7vw, 76px);
+  font-size: clamp(43px, 7vw, 76px);
   line-height: 1.12;
   font-weight: normal;
   margin-bottom: 25px;
@@ -104,8 +117,8 @@ h1 {
 
 .hero p {
   color: #d0d7df;
-  max-width: 560px;
-  font-size: 17px;
+  max-width: 590px;
+  font-size: 18px;
   margin-bottom: 32px;
 }
 
@@ -114,7 +127,7 @@ h1 {
   background: var(--silver);
   color: var(--navy);
   padding: 14px 27px;
-  font-size: 12px;
+  font-size: 13px;
   font-weight: bold;
   letter-spacing: 1px;
   text-transform: uppercase;
@@ -129,6 +142,7 @@ h1 {
 section {
   padding: 90px 9%;
   background: var(--navy);
+  scroll-margin-top: 110px;
 }
 
 .section-heading {
@@ -136,19 +150,24 @@ section {
   margin-bottom: 48px;
 }
 
-.section-heading .eyebrow { margin-bottom: 10px; }
+.section-heading .eyebrow {
+  margin-bottom: 10px;
+}
 
 h2 {
-  font-family: Georgia, serif;
   font-size: clamp(32px, 5vw, 46px);
   font-weight: normal;
+  line-height: 1.2;
 }
 
 .section-heading p {
   color: var(--muted);
-  max-width: 600px;
-  margin: 12px auto 0;
+  max-width: 650px;
+  margin: 15px auto 0;
+  font-size: 16px;
 }
+
+/* ABOUT */
 
 .about-grid {
   display: grid;
@@ -158,18 +177,23 @@ h2 {
 }
 
 .about-image {
-  height: 430px;
+  min-height: 470px;
   background:
     linear-gradient(rgba(7,24,45,.12), rgba(7,24,45,.12)),
     url("https://images.unsplash.com/photo-1564501049412-61c2a3083791?auto=format&fit=crop&w=1200&q=85") center/cover;
 }
 
-.about-text h2 { margin-bottom: 22px; }
+.about-text h2 {
+  margin-bottom: 22px;
+}
 
 .about-text p {
   color: var(--muted);
   margin-bottom: 17px;
+  font-size: 16px;
 }
+
+/* ROOMS */
 
 .rooms {
   background: var(--navy);
@@ -177,39 +201,69 @@ h2 {
 
 .room-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
 }
 
 .room-card {
   background: var(--navy-card);
   border: 1px solid var(--border);
-  padding: 30px 24px;
+  padding: 30px 25px;
+  display: flex;
+  flex-direction: column;
   transition: .3s;
 }
 
 .room-card:hover {
   border-color: var(--silver);
-  transform: translateY(-5px);
+  transform: translateY(-4px);
 }
 
 .room-card h3 {
-  font-family: Georgia, serif;
-  font-size: 22px;
+  font-size: 25px;
   font-weight: normal;
-  margin-bottom: 12px;
+  line-height: 1.3;
+  margin-bottom: 10px;
 }
 
-.room-card p {
+.room-subtitle {
+  color: var(--silver);
+  font-size: 14px;
+  font-style: italic;
+  margin-bottom: 17px;
+}
+
+.room-description {
   color: var(--muted);
   font-size: 14px;
+  margin-bottom: 22px;
+}
+
+.amenities-title {
+  color: var(--silver);
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.room-card ul {
+  padding-left: 19px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.room-card li {
+  margin-bottom: 5px;
 }
 
 .price {
   color: var(--silver);
-  font-size: 24px;
+  font-size: 27px;
   font-weight: bold;
-  margin-top: 22px;
+  margin-top: 25px;
+  padding-top: 17px;
+  border-top: 1px solid var(--border);
 }
 
 .price small {
@@ -218,112 +272,219 @@ h2 {
   font-weight: normal;
 }
 
+/* SERVICES */
+
+.services {
+  background: var(--navy);
+}
+
 .facility-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 20px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
 }
 
 .facility-card {
-  min-height: 230px;
-  padding: 30px;
+  padding: 32px;
   background: var(--navy-card);
   border: 1px solid var(--border);
+  transition: .3s;
 }
 
-.facility-card .number {
+.facility-card:hover {
+  border-color: var(--silver);
+}
+
+.facility-number {
   color: var(--silver);
-  font-size: 13px;
-  letter-spacing: 2px;
-  margin-bottom: 25px;
+  font-size: 12px;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
 }
 
 .facility-card h3 {
-  font-family: Georgia, serif;
-  font-size: 24px;
+  font-size: 26px;
   font-weight: normal;
-  margin-bottom: 10px;
+  margin-bottom: 12px;
 }
 
-.facility-card p { color: var(--muted); font-size: 14px; }
+.facility-card h4 {
+  color: var(--silver);
+  font-size: 16px;
+  font-weight: normal;
+  font-style: italic;
+  margin-bottom: 13px;
+}
+
+.facility-card p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 13px;
+}
+
+.facility-card ul {
+  color: var(--muted);
+  padding-left: 20px;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.facility-card li {
+  margin-bottom: 8px;
+}
+
+.service-price {
+  color: var(--silver);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* CONFERENCE */
 
 .conference {
   background:
-    linear-gradient(rgba(7,24,45,.88), rgba(7,24,45,.95)),
+    linear-gradient(rgba(7,24,45,.91), rgba(7,24,45,.95)),
     url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1800&q=85") center/cover;
   text-align: center;
 }
 
 .conference p {
-  max-width: 650px;
+  max-width: 700px;
   color: #d0d7df;
-  margin: 18px auto 30px;
+  margin: 20px auto 30px;
+  font-size: 17px;
 }
+
+/* CONTACT */
 
 .contact-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 20px;
 }
 
 .contact-card {
-  padding: 25px;
+  padding: 30px;
   background: var(--navy-card);
   border: 1px solid var(--border);
 }
 
 .contact-card h3 {
   color: var(--silver);
-  font-size: 13px;
+  font-size: 20px;
   letter-spacing: 2px;
-  text-transform: uppercase;
-  margin-bottom: 12px;
+  font-weight: normal;
+  margin-bottom: 18px;
 }
 
-.contact-card p { color: var(--muted); }
+.contact-card p,
+.contact-card a {
+  color: var(--muted);
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
 
-.contact-card a:hover { color: var(--silver); }
+.contact-card a:hover {
+  color: var(--white);
+}
+
+/* FOOTER */
 
 footer {
-  background: #051225;
+  background: var(--navy-deep);
   border-top: 1px solid var(--border);
-  padding: 30px 7%;
+  padding: 35px 7%;
   text-align: center;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   letter-spacing: 1px;
 }
 
-@media (max-width: 760px) {
+footer p {
+  margin-bottom: 8px;
+}
+
+.footer-tagline {
+  color: var(--silver);
+  font-style: italic;
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
   header {
-    padding: 13px 5%;
-    flex-wrap: wrap;
-    gap: 12px;
+    padding: 15px 5%;
+    flex-direction: column;
+    gap: 15px;
   }
 
-  .logo img { width: 43px; height: 43px; }
+  .logo img {
+    width: 48px;
+    height: 48px;
+  }
 
-  .logo span { font-size: 13px; }
+  .logo span {
+    font-size: 16px;
+  }
 
   nav {
     width: 100%;
     justify-content: space-between;
-    gap: 10px;
+    gap: 12px;
     overflow-x: auto;
   }
 
-  nav a { font-size: 11px; white-space: nowrap; }
+  nav a {
+    font-size: 14px;
+    white-space: nowrap;
+  }
 
   .hero {
-    min-height: 570px;
+    min-height: 620px;
     padding: 75px 7%;
   }
 
-  section { padding: 70px 7%; }
+  section {
+    padding: 70px 7%;
+  }
 
-  .about-grid { grid-template-columns: 1fr; gap: 30px; }
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
 
-  .about-image { height: 300px; }
+  .about-image {
+    min-height: 310px;
+  }
+
+  .facility-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .logo span {
+    font-size: 14px;
+    letter-spacing: 1.5px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .room-card,
+  .facility-card,
+  .contact-card {
+    padding: 24px 20px;
+  }
 }
 </style>
 </head>
@@ -346,139 +507,446 @@ footer {
 </header>
 
 <main>
+
+<!-- HOME -->
+
 <section class="hero" id="home">
   <div class="hero-content">
     <div class="eyebrow">Welcome to Skyline Grand Hotel</div>
+
     <h1>Experience Comfort. Discover Elegance.</h1>
-    <p>More than a stay, a complete experience. Discover refined accommodation and exceptional hospitality in the heart of Avondale, Lusaka.</p>
+
+    <p>
+      More than a stay, a complete experience.
+      Discover refined accommodation and exceptional hospitality
+      in the heart of Avondale, Lusaka.
+    </p>
+
     <a href="#rooms" class="button">Explore Our Rooms</a>
   </div>
 </section>
 
+<!-- ABOUT -->
+
 <section id="about">
   <div class="about-grid">
+
     <div class="about-image"></div>
+
     <div class="about-text">
       <div class="eyebrow">A New Standard of Hospitality</div>
-      <h2>Welcome to Skyline Grand Hotel</h2>
-      <p>Nestled in the heart of Avondale, Lusaka, Skyline Grand Hotel offers a refined blend of comfort, elegance and exceptional hospitality. Designed for both business and leisure travellers, our hotel provides a welcoming retreat where every detail contributes to a memorable experience.</p>
-      <p>From comfortable accommodation to dining, leisure and modern conference facilities, we bring together everything you need under one roof.</p>
-      <p>Whether you are visiting for business, a weekend escape or a special occasion, Skyline Grand Hotel welcomes you to experience something exceptional.</p>
+
+      <h2>About Skyline Grand Hotel</h2>
+
+      <p>
+        Welcome to Skyline Grand Hotel, where luxury meets comfort
+        and every stay becomes an unforgettable experience.
+        Located along Imboswa Road, Avondale, Lusaka, we offer
+        a perfect blend of elegance, relaxation and exceptional hospitality.
+      </p>
+
+      <p>
+        Whether you're visiting for business, leisure or a special
+        occasion, enjoy our beautifully furnished rooms, swimming pool,
+        fully equipped gym, restaurant, bar and modern conference facilities.
+        From peaceful accommodation to memorable dining and relaxation,
+        we bring everything you need under one roof.
+      </p>
+
+      <p>
+        At Skyline Grand Hotel, we don't just offer accommodation;
+        we create experiences worth coming back for.
+      </p>
+
+      <p>
+        <strong>Experience comfort. Embrace luxury. Discover Skyline.</strong>
+      </p>
     </div>
+
   </div>
 </section>
 
+<!-- ROOMS -->
+
 <section class="rooms" id="rooms">
+
   <div class="section-heading">
     <div class="eyebrow">Stay With Us</div>
-    <h2>Our Accommodation</h2>
-    <p>Discover a selection of thoughtfully presented rooms designed for comfort and relaxation.</p>
+    <h2>Our Rooms & Suites</h2>
+    <p>
+      Discover comfort, convenience and exceptional hospitality
+      in our selection of beautifully furnished accommodation.
+    </p>
   </div>
 
   <div class="room-grid">
-    <div class="room-card">
+
+    <!-- STANDARD ROOM -->
+
+    <article class="room-card">
       <h3>Standard Room</h3>
-      <p>Comfortable accommodation for a relaxing stay.</p>
+      <div class="room-subtitle">Comfort Meets Elegance</div>
+
+      <p class="room-description">
+        Enjoy a comfortable stay in our beautifully furnished
+        Standard Room, featuring a queen-size bed, air conditioning,
+        Smart TV, fridge and outstanding views.
+      </p>
+
+      <div class="amenities-title">Room amenities include:</div>
+
+      <ul>
+        <li>Hot and cold water</li>
+        <li>Hair dryer</li>
+        <li>Iron and ironing board</li>
+        <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
+        <li>Two complimentary bottles of drinking water</li>
+        <li>Complimentary full English breakfast served buffet-style</li>
+      </ul>
+
+      <p class="room-description">
+        Enjoy comfort, convenience and exceptional hospitality
+        at Skyline Grand Hotel.
+      </p>
+
       <div class="price">K1,200 <small>/ night</small></div>
-    </div>
+    </article>
 
-    <div class="room-card">
+    <!-- DELUXE ROOM -->
+
+    <article class="room-card">
       <h3>Deluxe Room</h3>
-      <p>Enhanced comfort with a refined atmosphere.</p>
+      <div class="room-subtitle">More Space, More Comfort</div>
+
+      <p class="room-description">
+        Enjoy extra space and relaxation in our Deluxe Room,
+        featuring a spacious double bed, larger than the Standard
+        Room bed, comfortably accommodating two guests.
+      </p>
+
+      <div class="amenities-title">Room amenities include:</div>
+
+      <ul>
+        <li>Air conditioning and Smart TV</li>
+        <li>In-room fridge</li>
+        <li>Hot and cold water</li>
+        <li>Hair dryer, iron and ironing board</li>
+        <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
+        <li>Two complimentary bottles of drinking water</li>
+        <li>Complimentary full English breakfast served buffet-style</li>
+      </ul>
+
+      <p class="room-description">
+        Enjoy more space, comfort and a memorable stay
+        at Skyline Grand Hotel.
+      </p>
+
       <div class="price">K1,500 <small>/ night</small></div>
-    </div>
+    </article>
 
-    <div class="room-card">
-      <h3>Executive Room</h3>
-      <p>A more elevated stay for guests seeking extra comfort.</p>
-      <div class="price">K1,700 <small>/ night</small></div>
-    </div>
+    <!-- STANDARD SUITE -->
 
-    <div class="room-card">
+    <article class="room-card">
       <h3>Standard Suite</h3>
-      <p>More space and comfort for a memorable stay.</p>
-      <div class="price">K1,900 <small>/ night</small></div>
-    </div>
+      <div class="room-subtitle">Space, Luxury & Comfort</div>
 
-    <div class="room-card">
+      <p class="room-description">
+        Experience elevated comfort in our spacious Standard Suite,
+        offering more room to relax and unwind. Beautifully furnished
+        with a comfortable double bed, it provides the perfect setting
+        for both short and extended stays.
+      </p>
+
+      <div class="amenities-title">Room amenities include:</div>
+
+      <ul>
+        <li>Air conditioning and Smart TV</li>
+        <li>Private fully equipped kitchen with a stove and microwave</li>
+        <li>In-room fridge</li>
+        <li>Hot and cold water</li>
+        <li>Hair dryer, iron and ironing board</li>
+        <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
+        <li>Two complimentary bottles of drinking water</li>
+        <li>Complimentary full English breakfast served buffet-style</li>
+      </ul>
+
+      <p class="room-description">
+        Enjoy extra space, modern convenience and exceptional
+        hospitality at Skyline Grand Hotel.
+      </p>
+
+      <div class="price">K1,700 <small>/ night</small></div>
+    </article>
+
+    <!-- EXECUTIVE ROOM -->
+
+    <article class="room-card">
+      <h3>Executive Room</h3>
+      <div class="room-subtitle">Luxury, Space & Breathtaking Views</div>
+
+      <p class="room-description">
+        Experience premium comfort in our beautifully furnished
+        Executive Room, designed to offer an exceptional stay.
+        Enjoy spacious accommodation, a comfortable double bed
+        and stunning floor-to-ceiling glass windows offering
+        uninterrupted panoramic views of the city.
+      </p>
+
+      <div class="amenities-title">Room amenities include:</div>
+
+      <ul>
+        <li>Air conditioning and Smart TV</li>
+        <li>In-room fridge</li>
+        <li>Hot and cold water</li>
+        <li>Hair dryer, iron and ironing board</li>
+        <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
+        <li>Two complimentary bottles of drinking water</li>
+        <li>Complimentary full English breakfast served buffet-style</li>
+      </ul>
+
+      <p class="room-description">
+        Enjoy a perfect combination of elegance, comfort and
+        breathtaking city views at Skyline Grand Hotel.
+      </p>
+
+      <div class="price">K1,900 <small>/ night</small></div>
+    </article>
+
+    <!-- EXECUTIVE SUITE -->
+
+    <article class="room-card">
       <h3>Executive Suite</h3>
-      <p>Our premium accommodation experience.</p>
+      <div class="room-subtitle">The Ultimate Luxury Experience</div>
+
+      <p class="room-description">
+        Experience spacious luxury in our beautifully designed
+        Executive Suite, perfect for families, groups or guests
+        seeking extra comfort and privacy. Featuring two separate
+        bedrooms, a private balcony and a fully equipped kitchen,
+        this suite offers the perfect home-away-from-home experience.
+      </p>
+
+      <div class="amenities-title">Suite amenities include:</div>
+
+      <ul>
+        <li>Two spacious bedrooms</li>
+        <li>Private balcony</li>
+        <li>Fully equipped kitchen</li>
+        <li>Stove and microwave</li>
+        <li>In-room fridge</li>
+        <li>Air conditioning and Smart TVs</li>
+        <li>Hot and cold water</li>
+        <li>Hair dryer</li>
+        <li>Iron and ironing board</li>
+        <li>Cups, electric kettle, tea, coffee, milk, sugar and teaspoons</li>
+        <li>Two complimentary bottles of drinking water</li>
+        <li>Complimentary full English breakfast served buffet-style</li>
+      </ul>
+
+      <p class="room-description">
+        Enjoy the perfect blend of space, privacy, convenience
+        and luxury at Skyline Grand Hotel.
+      </p>
+
       <div class="price">K2,500 <small>/ night</small></div>
-    </div>
+    </article>
+
   </div>
+
+  <div class="section-heading" style="margin-top:45px;margin-bottom:0;">
+    <p><em>Experience comfort. Embrace luxury. Discover Skyline.</em></p>
+  </div>
+
 </section>
 
-<section id="facilities">
+<!-- OTHER SERVICES -->
+
+<section class="services" id="facilities">
+
   <div class="section-heading">
-    <div class="eyebrow">Everything Under One Roof</div>
-    <h2>Hotel Facilities</h2>
-    <p>Enjoy convenience, relaxation and recreation throughout your stay.</p>
+    <div class="eyebrow">Discover More</div>
+    <h2>Discover More at Skyline Grand Hotel</h2>
+    <p>
+      Beyond accommodation, enjoy dining, entertainment,
+      fitness and relaxation all under one roof.
+    </p>
   </div>
 
   <div class="facility-grid">
-    <div class="facility-card">
-      <div class="number">01 / DINING</div>
+
+    <!-- RESTAURANT -->
+
+    <article class="facility-card">
+      <div class="facility-number">01 / DINING</div>
+
       <h3>Restaurant</h3>
-      <p>Enjoy a welcoming dining experience at our hotel restaurant.</p>
-    </div>
+      <h4>A Taste Worth Experiencing</h4>
 
-    <div class="facility-card">
-      <div class="number">02 / SOCIAL</div>
-      <h3>Bar</h3>
-      <p>Unwind and enjoy time with friends in our bar.</p>
-    </div>
+      <p>
+        Enjoy delicious meals in a welcoming atmosphere.
+        Whether you're joining us for breakfast, lunch or dinner,
+        there's something to satisfy your cravings.
+        Come through and explore our menu.
+      </p>
+    </article>
 
-    <div class="facility-card">
-      <div class="number">03 / LEISURE</div>
+    <!-- BARS -->
+
+    <article class="facility-card">
+      <div class="facility-number">02 / ENTERTAINMENT</div>
+
+      <h3>Our Two Bars</h3>
+      <h4>Drinks, Vibes & Good Times</h4>
+
+      <p>
+        Unwind and enjoy great moments at our two bars,
+        perfect for socialising, relaxing and entertainment.
+        Come through and explore our drinks menus
+        and discover what we have to offer.
+      </p>
+    </article>
+
+    <!-- CONFERENCE -->
+
+    <article class="facility-card">
+      <div class="facility-number">03 / BUSINESS & EVENTS</div>
+
+      <h3>Conference Facilities</h3>
+      <h4>Meetings & Events Made Easy</h4>
+
+      <p>
+        Host your next meeting, seminar, workshop or special
+        event in our conference facility, accommodating
+        up to 120 people.
+      </p>
+
+      <p>
+        Get in touch, tell us about your event and we'll
+        provide a suitable package and pricing.
+      </p>
+    </article>
+
+    <!-- SWIMMING POOL -->
+
+    <article class="facility-card">
+      <div class="facility-number">04 / LEISURE</div>
+
       <h3>Swimming Pool</h3>
-      <p>Take a refreshing break and enjoy a relaxing poolside experience.</p>
-    </div>
+      <h4>Relax, Refresh & Unwind</h4>
 
-    <div class="facility-card">
-      <div class="number">04 / WELLNESS</div>
+      <p>
+        Enjoy a refreshing swim in our swimming pool,
+        whether you're a hotel guest or visiting us for the day.
+      </p>
+
+      <ul>
+        <li>Hotel residents: <span class="service-price">Complimentary swimming</span></li>
+        <li>Outside guests: <span class="service-price">K150 per person</span></li>
+      </ul>
+    </article>
+
+    <!-- GYM -->
+
+    <article class="facility-card">
+      <div class="facility-number">05 / WELLNESS</div>
+
       <h3>Fully Equipped Gym</h3>
-      <p>Stay active and maintain your fitness routine during your stay.</p>
-    </div>
+      <h4>Fitness Meets Convenience</h4>
+
+      <p>
+        Stay active and work towards your fitness goals
+        in our fully equipped gym.
+      </p>
+
+      <ul>
+        <li>Daily access: <span class="service-price">K150</span></li>
+        <li>Monthly membership: <span class="service-price">K550</span></li>
+      </ul>
+    </article>
+
   </div>
 </section>
+
+<!-- CONFERENCE ENQUIRY -->
 
 <section class="conference">
   <div class="eyebrow">Business & Events</div>
-  <h2>Modern Conference Facilities</h2>
-  <p>Skyline Grand Hotel provides modern conference facilities suited to business meetings, professional gatherings and corporate events.</p>
+
+  <h2>Make Your Next Event Exceptional</h2>
+
+  <p>
+    Planning a meeting, seminar, workshop or special occasion?
+    Contact Skyline Grand Hotel and let our team help you
+    find a suitable conference package.
+  </p>
+
   <a href="#contact" class="button">Make an Enquiry</a>
 </section>
 
+<!-- CONTACT -->
+
 <section id="contact">
+
   <div class="section-heading">
     <div class="eyebrow">Get In Touch</div>
+
     <h2>We'd Love to Welcome You</h2>
-    <p>Contact our team for accommodation enquiries and further information.</p>
+
+    <p>
+      Whether you're planning a stay, visiting our facilities
+      or organising an event, our team is ready to hear from you.
+    </p>
   </div>
 
   <div class="contact-grid">
+
     <div class="contact-card">
       <h3>Find Us</h3>
-      <p>Imboswa Road, Avondale, Lusaka, Zambia</p>
-      <p><a href="https://www.google.com/maps/search/?api=1&query=Skyline+Grand+Hotel+Avondale+Lusaka" target="_blank">Get Directions ↗</a></p>
+
+      <p>
+        Imboswa Road, Avondale, Lusaka, Zambia
+      </p>
+
+      <p style="margin-top:15px;">
+        <a href="https://www.google.com/maps/search/?api=1&query=Skyline+Grand+Hotel+Avondale+Lusaka" target="_blank" rel="noopener">
+          Get Directions ↗
+        </a>
+      </p>
     </div>
 
     <div class="contact-card">
       <h3>Call Us</h3>
-      <p><a href="tel:0574867690">0574867690</a></p>
+
+      <p>
+        <a href="tel:0574867690">0574867690</a>
+      </p>
     </div>
 
     <div class="contact-card">
       <h3>Email Us</h3>
-      <p><a href="mailto:skylinegrandhotelltd@gmail.com">skylinegrandhotelltd@gmail.com</a></p>
+
+      <p>
+        <a href="mailto:skylinegrandhotelltd@gmail.com">
+          skylinegrandhotelltd@gmail.com
+        </a>
+      </p>
     </div>
+
   </div>
+
 </section>
+
 </main>
+
+<!-- FOOTER -->
 
 <footer>
   <p>SKYLINE GRAND HOTEL · LUSAKA, ZAMBIA</p>
-  <p>MORE THAN A STAY, A COMPLETE EXPERIENCE!</p>
+
+  <p class="footer-tagline">
+    MORE THAN A STAY, A COMPLETE EXPERIENCE!
+  </p>
+
   <p>© 2026 Skyline Grand Hotel. All rights reserved.</p>
 </footer>
 
